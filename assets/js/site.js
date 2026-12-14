@@ -1,6 +1,6 @@
 /* Effets propres à Stratygo. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles, les mesures
    et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -14,24 +14,28 @@ function auDefilement(section, tl, { start = 'top 82%', end = 'top 30%', scrub =
 }
 
 /* ===== Le moment de l'accueil : la tournée ===== */
-const L = 5600, PORTES = [1250, 2250, 3250, 4250];
+const L = 5600, LOIN = 4200, PORTES = [1250, 2250, 3250, 4250];
 function tournee() {
   const sec = $('.tournee');
   if (!sec || !gsap || !ST()) return;
-  const fen = $('.rue-fenetre', sec), rue = $('.rue', sec), vend = $('.vendeur', sec);
+  const fen = $('.rue-fenetre', sec), rue = $('.rue', sec), vend = $('.vendeur', sec), loin = $('.rue-loin', sec);
   const fiches = $$('.fiche', sec), cases = $$('[data-case]', sec), etatEl = $('[data-carnet-etat]', sec);
-  const m = { s: 0.4, W: 1000, V: 300, vw: 50 };
+  const nuages = $$('.nuage', sec);
+  const m = { s: 0.4, W: 1000, V: 300, vw: 50, f: 0.4 };
   const mesurer = () => {
     m.s = fen.clientHeight / 1000;
     m.W = fen.clientWidth;
     m.V = m.W * (window.matchMedia('(max-width: 760px)').matches ? 0.36 : 0.34);
     m.vw = vend.getBoundingClientRect().width || m.s * 120;
+    /* Le plan lointain défile moins vite, sans jamais montrer son bord. */
+    const course = Math.max(1, L * m.s - m.W);
+    m.f = Math.max(0, Math.min(0.42, (LOIN * m.s - m.W) / course));
   };
   mesurer();
   const p = { u: 640 };
   const camera = (u) => Math.min(0, Math.max(m.W - L * m.s, m.V - u * m.s));
   const arrets = [640, ...PORTES.map((d) => d - 110), 4900];
-  const marches = [], ouvertures = [];
+  const marches = [], frappes = [], ouvertures = [];
   const tl = gsap.timeline({ defaults: { ease: 'none' } });
   tl.set(p, { u: arrets[0] }, 0).set(sec, { '--p1': 0, '--p2': 0, '--p3': 0, '--p4': 0 }, 0);
   let t = 0.45;
@@ -40,29 +44,39 @@ function tournee() {
     marches.push([t, t + 1.2]);
     t += 1.2;
     if (i <= 4) {
+      /* Il frappe (bulle « Toc toc ! »), puis la porte s'ouvre et la lumière se répand sur le trottoir. */
+      frappes.push([t, t + 0.45]);
+      t += 0.45;
       ouvertures.push(t);
       tl.fromTo(sec, { [`--p${i}`]: 0 }, { [`--p${i}`]: 1, duration: 0.35, ease: 'power2.out', immediateRender: false }, t);
-      t += 1.15;
+      t += 1.05;
     }
   }
   const fin = t - 0.25;
   tl.to({}, { duration: 0.7 }, t);
 
-  let actif = -1;
+  let actif = -1, bulle = 0, frappe = false;
   const majFiche = (tt) => {
     let k = 0;
     ouvertures.forEach((o, i) => { if (tt >= o - 0.05) k = i + 1; });
     if (tt >= fin) k = 5;
+    let b = 0;
+    frappes.forEach(([a], i) => { if (tt >= a - 0.02 && tt < ouvertures[i] + 0.5) b = i + 1; });
+    const f = frappes.some(([a, z]) => tt >= a && tt < z);
+    if (b !== bulle) { bulle = b; sec.dataset.toc = String(b); }
+    if (f !== frappe) { frappe = f; vend.classList.toggle('frappe', f); }
     if (k === actif) return;
     actif = k;
-    fiches.forEach((f, i) => f.classList.toggle('actif', i === k));
+    fiches.forEach((fi, i) => fi.classList.toggle('actif', i === k));
     cases.forEach((c, i) => c.classList.toggle('coche', i < Math.min(k, 4)));
     const d = etatEl.dataset;
-    etatEl.textContent = k === 0 ? d.depart : k === 5 ? d.fin : `${d.porte} ${k} ${d.sur}`.replace(/ sur/, ' sur');
+    etatEl.textContent = k === 0 ? d.depart : k === 5 ? d.fin : `${d.porte} ${k}\u00a0${d.sur}`;
   };
   const placer = () => {
     const u = p.u, tt = tl.time();
-    rue.style.transform = `translate3d(${camera(u).toFixed(1)}px,0,0)`;
+    const cam = camera(u);
+    rue.style.transform = `translate3d(${cam.toFixed(1)}px,0,0)`;
+    if (loin) loin.style.transform = `translate3d(${(cam * m.f).toFixed(1)}px,0,0)`;
     vend.style.transform = `translate3d(${(u * m.s - m.vw / 2).toFixed(1)}px,0,0)`;
     const enMarche = marches.some(([a, b]) => tt > a + 0.02 && tt < b - 0.02);
     const phase = u / 30;
@@ -74,6 +88,12 @@ function tournee() {
   ST().addEventListener('refreshInit', mesurer);
   ST().create({ trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 0.5, animation: tl, invalidateOnRefresh: true, onRefresh: placer });
   placer();
+  /* Les nuages passent tout seuls, même à l'arrêt ; la boucle ne tourne qu'à l'écran. */
+  const vit = [14, 9, 11, 7];
+  boucle($('.ciel', sec), (dt, temps) => {
+    const W = m.W + 400;
+    nuages.forEach((n, i) => { const x = ((temps * vit[i] * 3 + i * W / 4) % W) - 200; n.style.transform = `translate3d(${x.toFixed(1)}px,0,0)`; });
+  });
 }
 
 /* ===== Petites animations de l'accueil ===== */
@@ -167,6 +187,59 @@ function candidature() {
   if (location.hash === '#candidature' && new URLSearchParams(location.search).get('poste')) majRecap();
 }
 
+/* ===== Quel poste vous ressemble ? ===== */
+function quiz() {
+  const z = $('[data-quiz]');
+  if (!z) return;
+  const qs = $$('[data-quiz-question]', z), points = $$('[data-quiz-point]'), res = $('[data-quiz-resultat]', z);
+  const votes = [];
+  let i = 0, choisi = 'commercial';
+  const montrer = (n) => {
+    qs.forEach((q, k) => { q.hidden = k !== n; });
+    points.forEach((p, k) => { p.classList.toggle('courant', k === n); p.classList.toggle('fait', k < n); });
+    const q = qs[n];
+    if (q && gsap) gsap.fromTo($$('.quiz-reponse', q), { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, stagger: 0.06, ease: 'power2.out' });
+  };
+  const conclure = () => {
+    const ordre = ['commercial', 'manager', 'adv'];
+    const compte = Object.fromEntries(ordre.map((p) => [p, votes.filter((v) => v === p).length]));
+    const max = Math.max(...Object.values(compte));
+    const gagnants = ordre.filter((p) => compte[p] === max);
+    choisi = gagnants[0];
+    qs.forEach((q) => { q.hidden = true; });
+    points.forEach((p) => { p.classList.remove('courant'); p.classList.add('fait'); });
+    $$('[data-quiz-poste]', res).forEach((e) => { e.hidden = e.dataset.quizPoste !== choisi; });
+    $('[data-quiz-egalite]', res).hidden = gagnants.length < 2;
+    res.hidden = false;
+    res.focus({ preventScroll: true });
+    if (gsap) {
+      gsap.fromTo($('.badge-cordon', res), { scaleY: 0 }, { scaleY: 1, duration: 0.35, ease: 'power2.out' });
+      gsap.fromTo($('.quiz-badge', res), { y: -80, rotation: -8 }, { y: 0, rotation: 0, duration: 1, ease: 'elastic.out(1, .45)', delay: 0.15 });
+    }
+    window.ScrollTrigger && window.ScrollTrigger.refresh();
+  };
+  z.addEventListener('click', (e) => {
+    const r = e.target.closest('.quiz-reponse');
+    if (r) {
+      votes[i] = r.dataset.poste;
+      r.classList.add('choisie');
+      setTimeout(() => { i += 1; if (i < qs.length) montrer(i); else conclure(); }, 220);
+      return;
+    }
+    if (e.target.closest('[data-quiz-recommencer]')) {
+      votes.length = 0; i = 0; res.hidden = true;
+      $$('.quiz-reponse.choisie', z).forEach((b) => b.classList.remove('choisie'));
+      montrer(0); window.ScrollTrigger && window.ScrollTrigger.refresh();
+      $('.quiz-reponse', qs[0]).focus({ preventScroll: true });
+      return;
+    }
+    if (e.target.closest('[data-quiz-postuler]')) {
+      const radio = document.querySelector(`input[name="poste"][value="${choisi}"]`);
+      if (radio) { radio.checked = true; radio.dispatchEvent(new Event('change', { bubbles: true })); }
+    }
+  });
+}
+
 /* ===== Pages intérieures ===== */
 function escalierCarriere() {
   const sec = $('.carriere');
@@ -229,7 +302,7 @@ function chiffreRoule() {
   if (!el || !gsap) return null;
   return () => {
     const fin = 83000, o = { v: 0 };
-    gsap.to(o, { v: fin, duration: 1.4, ease: 'power3.out', onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString('fr-FR').replace(/\s/g, ' '); } });
+    gsap.to(o, { v: fin, duration: 1.4, ease: 'power3.out', onUpdate: () => { el.textContent = Math.round(o.v).toLocaleString('fr-FR').replace(/\s/g, '\u00a0'); } });
   };
 }
 
@@ -243,12 +316,14 @@ function titreAccueil(tl, a) {
   const h1 = $('.hero-titre');
   tl.fromTo(lignes, { clipPath: 'inset(0 0 100% 0)', y: '0.4em' }, { clipPath: 'inset(0 0 -20% 0)', y: 0, duration: 0.7, stagger: 0.12, ease: 'power3.out' }, a)
     .call(() => { h1.classList.add('pose'); gsap.set(lignes, { clearProps: 'clipPath,transform' }); }, null, a + 0.95);
+  const trait = $('.souligne');
+  if (trait) tl.fromTo(trait, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, a + 0.55);
 }
 
 demarrer({
   preparer() {
     tournee(); atouts(); badges(); tampons(); voiture(); tasse();
-    escalierCarriere(); methode(); billets(); frise(); coeur(); candidature();
+    escalierCarriere(); methode(); billets(); frise(); coeur(); candidature(); quiz();
     lancerPlan = planContact(); lancerChiffre = chiffreRoule();
   },
   /* Intro : une porte rouge se trace, le logo apparaît, la porte glisse jusqu'à celle de la page et le panneau s'ouvre sur elle. */
@@ -269,6 +344,8 @@ demarrer({
     if (h1) h1.classList.add('pose');
     if (gsap) gsap.set('.hero-ligne', { clearProps: 'clipPath,transform' });
     $$('.plan-rue').forEach((t) => { t.style.strokeDashoffset = '0'; });
+    const trait = $('.souligne');
+    if (trait) trait.style.strokeDashoffset = '0';
   },
   arrivee() {
     if (!gsap) return;

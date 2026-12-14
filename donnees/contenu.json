@@ -254,5 +254,58 @@
     "Challenge de Noël",
     "Les Loups de Stratygo",
     "Serial Killer"
+  ],
+  "rejoindre_quiz": [
+    {
+      "q": "Ce qui vous motive le plus ?",
+      "r": [
+        {
+          "t": "Convaincre, en face à face",
+          "p": "commercial"
+        },
+        {
+          "t": "Faire grandir une équipe",
+          "p": "manager"
+        },
+        {
+          "t": "Que chaque dossier soit carré",
+          "p": "adv"
+        }
+      ]
+    },
+    {
+      "q": "Votre journée idéale ?",
+      "r": [
+        {
+          "t": "Sur le terrain, de porte en porte",
+          "p": "commercial"
+        },
+        {
+          "t": "Sur le terrain, à la tête de 4 à 8 commerciaux",
+          "p": "manager"
+        },
+        {
+          "t": "Au bureau, au cœur des ventes",
+          "p": "adv"
+        }
+      ]
+    },
+    {
+      "q": "Ce que vous voulez apprendre ?",
+      "r": [
+        {
+          "t": "La vente",
+          "p": "commercial"
+        },
+        {
+          "t": "Le management",
+          "p": "manager"
+        },
+        {
+          "t": "La qualité et le suivi des ventes",
+          "p": "adv"
+        }
+      ]
+    }
   ]
 }

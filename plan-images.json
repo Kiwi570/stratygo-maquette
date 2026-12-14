@@ -6,37 +6,37 @@
     "alt": "Stratygo, accélérateur de ventes"
   },
   {
-    "source": "recu/logo-sombre-4.png",
+    "source": "recu/logos/logo-sombre-4.png",
     "nom": "client-free",
     "role": "logo-client",
     "alt": "Free"
   },
   {
-    "source": "recu/logo-sombre-2.png",
+    "source": "recu/logos/logo-sombre-2.png",
     "nom": "client-plenitude",
     "role": "logo-client",
     "alt": "Eni Plenitude"
   },
   {
-    "source": "recu/logo-sombre-5.png",
+    "source": "recu/logos/logo-sombre-5.png",
     "nom": "client-tiko",
     "role": "logo-client",
     "alt": "Tiko"
   },
   {
-    "source": "recu/logo-sombre-6.png",
+    "source": "recu/logos/logo-sombre-6.png",
     "nom": "client-valentin-hauy",
     "role": "logo-client",
     "alt": "Association Valentin Haüy"
   },
   {
-    "source": "recu/contactez-nous-2.png",
+    "source": "recu/logos/contactez-nous-2.png",
     "nom": "membre-cncef",
     "role": "logo-client",
     "alt": "CNCEF"
   },
   {
-    "source": "recu/contactez-nous-3.png",
+    "source": "recu/logos/contactez-nous-3.png",
     "nom": "membre-orias",
     "role": "logo-client",
     "alt": "ORIAS"

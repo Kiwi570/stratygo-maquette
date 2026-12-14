@@ -1,7 +1,7 @@
 /* Accueil de Stratygo : ouverture, La tournée (le moment), pourquoi nous rejoindre, la journée, trois postes,
    pour les marques, appel final. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { L, PORTES } from '../../outils/rue.mjs';
+import { L, PORTES, LOIN } from '../../outils/rue.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/accueil-ouverture-1280.webp' };
 
@@ -14,9 +14,9 @@ const PICTOS = [
   (x) => `<path d="M${x} ${796} C${x - 44} ${768} ${x - 34} ${722} ${x} ${742} C${x + 34} ${722} ${x + 44} ${768} ${x} ${796} Z" fill="#c8232c"/>`,
 ];
 
-const portes = () => PORTES.map((d, i) => {
+const portes = (toc) => PORTES.map((d, i) => {
   const x = d - PL / 2, y = SOL - PH;
-  return `<g class="porte" style="--o: var(--p${i + 1}, 0)"><rect x="${x}" y="${y}" width="${PL}" height="${PH}" fill="#f4c46a"/><rect x="${x}" y="${SOL - 30}" width="${PL}" height="30" fill="#e9a94b"/>${PICTOS[i](d)}<g class="porte-battant"><rect x="${x}" y="${y}" width="${PL}" height="${PH}" fill="#c8232c"/><rect x="${x + 14}" y="${y + 18}" width="${PL - 28}" height="70" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><rect x="${x + 14}" y="${y + 104}" width="${PL - 28}" height="80" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><circle cx="${x + PL - 16}" cy="${SOL - 100}" r="6" fill="#f4d58a"/></g></g>`;
+  return `<g class="porte" style="--o: var(--p${i + 1}, 0)"><path class="porte-lumiere" d="M${x} ${SOL} H${x + PL} L${x + PL + 70} ${SOL + 78} H${x - 70} Z" fill="#ffd27a"/><rect x="${x}" y="${y}" width="${PL}" height="${PH}" fill="#f4c46a"/><rect x="${x}" y="${SOL - 30}" width="${PL}" height="30" fill="#e9a94b"/>${PICTOS[i](d)}<g class="porte-battant"><rect x="${x}" y="${y}" width="${PL}" height="${PH}" fill="#c8232c"/><rect x="${x + 14}" y="${y + 18}" width="${PL - 28}" height="70" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><rect x="${x + 14}" y="${y + 104}" width="${PL - 28}" height="80" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><circle cx="${x + PL - 16}" cy="${SOL - 100}" r="6" fill="#f4d58a"/></g><g class="bulle" data-bulle="${i + 1}"><rect x="${d - 40}" y="${y - 150}" width="230" height="84" rx="42" fill="#ffffff" stroke="#26282b" stroke-width="5"/><path d="M${d + 10} ${y - 70} l-22 34 l40 -34z" fill="#ffffff" stroke="#26282b" stroke-width="5" stroke-linejoin="round"/><rect x="${d - 8}" y="${y - 72}" width="46" height="8" fill="#ffffff"/><text x="${d + 75}" y="${y - 94}" text-anchor="middle" font-family="Zilla Slab, Georgia, serif" font-weight="700" font-size="44" fill="#c8232c">${toc}</text></g></g>`;
 }).join('');
 
 /* Le commercial, de profil, en polo marron comme l'équipe : jambes et bras pivotent à la hanche et à l'épaule. */
@@ -39,12 +39,12 @@ export default (c) => {
   const etapes = C.accueil_tournee_etapes, chiffres = C.accueil_tournee_chiffres;
   return html`
 <section class="hero ecran" id="debut">
-  ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('accueil.hero.titre1') + ' ' + c.s('accueil.hero.titre2'), cadrage: '62% 50%', cadrageMobile: '72% 50%', priorite: true, classe: 'hero-media', sizes: '100vw' })}
+  ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('pages.accueil.partageAlt'), cadrage: '62% 50%', cadrageMobile: '72% 50%', priorite: true, classe: 'hero-media', sizes: '100vw' })}
   <span class="hero-lumiere" data-effet="lumiere" aria-hidden="true"></span>
   <span class="hero-toc" data-iris-centre aria-hidden="true"><i></i><i></i></span>
   <div class="hero-texte conteneur">
     <p class="surtitre hero-sur">${c.t('accueil.hero.surtitre')}</p>
-    <h1 class="hero-titre"><span class="hero-ligne">${c.t('accueil.hero.titre1')}</span> <span class="hero-ligne">${c.t('accueil.hero.titre2')}</span></h1>
+    <h1 class="hero-titre"><span class="hero-ligne">${c.t('accueil.hero.titre1')}</span> <span class="hero-ligne">${c.t('accueil.hero.titre2')}</span> <span class="hero-ligne">${c.t('accueil.hero.titre3')} <span class="mot-souligne">${c.t('accueil.hero.titreMot')}<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path class="souligne" d="M4 16 C 70 6, 150 22, 296 8" fill="none" stroke="#c8232c" stroke-width="7" stroke-linecap="round" pathLength="1"/></svg></span></span></h1>
     <p class="hero-intro masque-ecran-bas">${c.t('accueil.hero.texte')}</p>
     <p class="hero-actions">
       ${c.lien('rejoindre', { classe: 'bouton', texte: c.t('accueil.hero.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
@@ -76,15 +76,17 @@ export default (c) => {
         <article class="fiche fiche--fin" data-fiche="${etapes.length}">
           <p class="fiche-sur">${c.t('accueil.tournee.retour.surtitre')}</p>
           <h3>${c.t('accueil.tournee.retour.titre')}</h3>
-          <ul class="fiche-chiffres">${chiffres.map((n) => html`<li><b>${n.nombre}</b><span>${n.libelle}</span></li>`)}</ul>
+          <ul class="fiche-chiffres">${chiffres.map((n) => html`<li><b>${brut(n.nombre.replace(/\s/g, '&nbsp;'))}</b><span>${n.libelle}</span></li>`)}</ul>
           <p class="fiche-actions">${c.lien('rejoindre', { classe: 'bouton', texte: c.t('accueil.tournee.actionPoste') })} ${c.lien('metiers', { ancre: 'partenariat', classe: 'lien-fleche', texte: c.t('accueil.tournee.actionMarque') })}</p>
         </article>
       </div>
     </div>
+    <div class="ciel" aria-hidden="true">${[1, 2, 3, 4].map((i) => html`<span class="nuage nuage--${i}"></span>`)}</div>
     <div class="rue-fenetre" aria-hidden="true">
+      <img class="rue-loin" src="/assets/images/rue-loin.svg" alt="" width="${LOIN}" height="1000" loading="eager" decoding="async">
       <div class="rue" data-effet="tournee">
         <img src="/assets/images/rue.svg" alt="" width="${L}" height="1000" loading="eager" decoding="async">
-        <svg class="rue-portes" viewBox="0 0 ${L} 1000" preserveAspectRatio="none">${brut(portes())}</svg>
+        <svg class="rue-portes" viewBox="0 0 ${L} 1000" preserveAspectRatio="none">${brut(portes(c.s('accueil.tournee.toc').replace(/ ([!?:;])/g, '\u00a0$1')))}</svg>
         ${brut(vendeur)}
       </div>
     </div>
@@ -126,6 +128,7 @@ export default (c) => {
     <h2 data-anime="lignes">${c.t('accueil.postes.titre')}</h2>
     <p data-anime>${c.t('accueil.postes.intro')}</p>
   </div>
+  <p class="postes-quiz">${c.lien('rejoindre', { ancre: 'quiz', classe: 'lien-fleche', texte: c.t('accueil.postes.quiz') })}</p>
   <ul class="badges">
     ${C.postes.map((p, i) => html`<li class="badge" style="--i:${i}">
       <span class="badge-cordon" aria-hidden="true"></span>

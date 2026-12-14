@@ -34,13 +34,13 @@
   },
   "client-free": {
     "nom": "client-free",
-    "source": "recu/logo-sombre-4.png",
+    "source": "recu/logos/logo-sombre-4.png",
     "role": "logo-client",
     "alt": "Free",
     "grok": false,
     "mention": null,
     "beaute": null,
-    "empreinte": "6648481e8d789295",
+    "empreinte": "f4feffc2ac9f5e25",
     "ratio": null,
     "largeurs": [
       160,
@@ -60,20 +60,20 @@
       "client-free-320.webp"
     ],
     "poids": {
-      "client-free-160.webp": 3688,
-      "client-free-320.webp": 7542
+      "client-free-160.webp": 3634,
+      "client-free-320.webp": 8162
     },
     "media": "c.media({ nom: 'client-free', alt: \"Free\", sizes: '160px' })"
   },
   "client-plenitude": {
     "nom": "client-plenitude",
-    "source": "recu/logo-sombre-2.png",
+    "source": "recu/logos/logo-sombre-2.png",
     "role": "logo-client",
     "alt": "Eni Plenitude",
     "grok": false,
     "mention": null,
     "beaute": null,
-    "empreinte": "f271099c0306106c",
+    "empreinte": "4b447c3249b7f71e",
     "ratio": null,
     "largeurs": [
       160,
@@ -100,13 +100,13 @@
   },
   "client-tiko": {
     "nom": "client-tiko",
-    "source": "recu/logo-sombre-5.png",
+    "source": "recu/logos/logo-sombre-5.png",
     "role": "logo-client",
     "alt": "Tiko",
     "grok": false,
     "mention": null,
     "beaute": null,
-    "empreinte": "abf82bea56b2dde5",
+    "empreinte": "e73e1467211118a1",
     "ratio": null,
     "largeurs": [
       160,
@@ -133,13 +133,13 @@
   },
   "client-valentin-hauy": {
     "nom": "client-valentin-hauy",
-    "source": "recu/logo-sombre-6.png",
+    "source": "recu/logos/logo-sombre-6.png",
     "role": "logo-client",
     "alt": "Association Valentin Haüy",
     "grok": false,
     "mention": null,
     "beaute": null,
-    "empreinte": "6b4b03d018eab28b",
+    "empreinte": "272c931b9904c653",
     "ratio": null,
     "largeurs": [
       160,
@@ -166,13 +166,13 @@
   },
   "membre-cncef": {
     "nom": "membre-cncef",
-    "source": "recu/contactez-nous-2.png",
+    "source": "recu/logos/contactez-nous-2.png",
     "role": "logo-client",
     "alt": "CNCEF",
     "grok": false,
     "mention": null,
     "beaute": null,
-    "empreinte": "0874e93d3dbf69f8",
+    "empreinte": "401d7eba82c80431",
     "ratio": null,
     "largeurs": [
       160,
@@ -192,20 +192,20 @@
       "membre-cncef-320.webp"
     ],
     "poids": {
-      "membre-cncef-160.webp": 3048,
-      "membre-cncef-320.webp": 6788
+      "membre-cncef-160.webp": 2844,
+      "membre-cncef-320.webp": 6010
     },
     "media": "c.media({ nom: 'membre-cncef', alt: \"CNCEF\", sizes: '160px' })"
   },
   "membre-orias": {
     "nom": "membre-orias",
-    "source": "recu/contactez-nous-3.png",
+    "source": "recu/logos/contactez-nous-3.png",
     "role": "logo-client",
     "alt": "ORIAS",
     "grok": false,
     "mention": null,
     "beaute": null,
-    "empreinte": "a668c1c363eaa155",
+    "empreinte": "668605a31eb43d9c",
     "ratio": null,
     "largeurs": [
       160,
@@ -225,8 +225,8 @@
       "membre-orias-320.webp"
     ],
     "poids": {
-      "membre-orias-160.webp": 2806,
-      "membre-orias-320.webp": 7264
+      "membre-orias-160.webp": 3492,
+      "membre-orias-320.webp": 8596
     },
     "media": "c.media({ nom: 'membre-orias', alt: \"ORIAS\", sizes: '160px' })"
   },

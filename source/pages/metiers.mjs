@@ -1,6 +1,6 @@
 /* Nos métiers (pour les marques) : grand chiffre puis bandeau, les quatre métiers, la méthode, les références,
    la demande de partenariat, une bande de fin. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'metiers', fichier: 'metiers', imagePartage: 'grok/metiers-ouverture-1280.webp' };
 
@@ -9,7 +9,7 @@ export default (c) => {
   return html`
 <section class="ouv-metiers" id="debut">
   <div class="conteneur ouv-metiers-haut">
-    <p class="metiers-chiffre" data-iris-centre><b data-effet="chiffre-roule">${c.t('metiers.chiffre')}</b><span>${c.t('metiers.chiffreLibelle')}</span></p>
+    <p class="metiers-chiffre" data-iris-centre><b data-effet="chiffre-roule">${brut(c.s('metiers.chiffre').replace(/\s/g, '&nbsp;'))}</b><span>${c.t('metiers.chiffreLibelle')}</span></p>
     <div class="ouv-metiers-texte">
       <p class="surtitre">${c.t('metiers.surtitre')}</p>
       <h1 data-anime="lignes">${c.t('metiers.titre')}</h1>

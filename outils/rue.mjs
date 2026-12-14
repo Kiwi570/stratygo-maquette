@@ -107,4 +107,21 @@ for (let lx = 760; lx < 4900; lx += 500) {
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L} ${H}" width="${L}" height="${H}">${parts.join('')}</svg>`;
 writeFileSync(new URL('../assets/images/rue.svg', import.meta.url), svg);
-console.log(`rue.svg : ${maisons.length} maisons, ${(svg.length / 1024).toFixed(0)} Ko`);
+
+/* Plan lointain : toits et immeubles plus hauts, pâles (perspective atmosphérique), qui défilent moins vite que la rue. */
+export const LOIN = 4200;
+const loin = [];
+graine = 31;
+for (let lx = 0; lx < LOIN;) {
+  const w = 160 + Math.round(alea() * 220), h = 640 + Math.round(alea() * 150), haut = SOL - h;
+  const ton = choix(['#d2dadd', '#cbd4d8', '#d8dfe1', '#c6cfd3']);
+  if (alea() > .55) loin.push(`<path d="M${lx} ${haut + 40} L${lx + w / 2} ${haut - 30} L${lx + w} ${haut + 40} Z" fill="#bcc6cb"/>`);
+  else loin.push(`<rect x="${lx}" y="${haut + 22}" width="${w}" height="18" fill="#bcc6cb"/>`);
+  loin.push(`<rect x="${lx}" y="${haut + 40}" width="${w}" height="${h}" fill="${ton}"/>`);
+  for (let fy = haut + 80; fy < SOL - 240; fy += 70) for (let fx = lx + 20; fx < lx + w - 40; fx += 48) if (alea() > .35) loin.push(`<rect x="${fx}" y="${fy}" width="22" height="34" fill="#e4eaec"/>`);
+  if (alea() > .7) { const ax = lx + w + 30; loin.push(`<circle cx="${ax}" cy="${SOL - 330}" r="80" fill="#b9c7bd"/><circle cx="${ax + 60}" cy="${SOL - 290}" r="60" fill="#c3d0c6"/>`); lx += 120; }
+  lx += w + Math.round(alea() * 18);
+}
+const svgLoin = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${LOIN} ${H}" width="${LOIN}" height="${H}">${loin.join('')}</svg>`;
+writeFileSync(new URL('../assets/images/rue-loin.svg', import.meta.url), svgLoin);
+if (process.argv[1] && process.argv[1].endsWith('rue.mjs')) console.log(`rue.svg : ${maisons.length} maisons, ${(svg.length / 1024).toFixed(0)} Ko ; rue-loin.svg ${(svgLoin.length / 1024).toFixed(0)} Ko`);

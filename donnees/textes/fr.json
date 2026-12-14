@@ -67,12 +67,14 @@
   "accueil": {
     "hero": {
       "surtitre": "Force de vente en porte-à-porte",
-      "titre1": "Une porte, puis une autre.",
-      "titre2": "Puis une carrière.",
+      "titre1": "Une porte,",
+      "titre2": "puis une autre.",
       "texte": "Stratygo recrute et forme des commerciaux de terrain pour de grandes marques : la fibre, l'énergie, le thermostat connecté et la collecte de dons.",
       "action": "Rejoindre l'équipe",
       "action2": "Vous êtes une marque ?",
-      "info": "380 vendeurs · 13 agences · un CDI pour chacun"
+      "info": "380 vendeurs · 13 agences · un CDI pour chacun",
+      "titre3": "Puis une",
+      "titreMot": "carrière."
     },
     "tournee": {
       "titre": "La tournée",
@@ -87,7 +89,8 @@
         "titre": "Et chaque année, ça donne :"
       },
       "actionPoste": "Choisir mon poste",
-      "actionMarque": "Confier une campagne"
+      "actionMarque": "Confier une campagne",
+      "toc": "Toc toc !"
     },
     "pourquoi": {
       "titre": "Pourquoi nous rejoindre",
@@ -105,7 +108,8 @@
     "postes": {
       "titre": "Trois façons d'entrer",
       "intro": "Trois postes, un CDI pour chacun.",
-      "lien": "Voir le poste"
+      "lien": "Voir le poste",
+      "quiz": "Vous hésitez ? Trois questions pour choisir."
     },
     "marques": {
       "surtitre": "Pour les marques",
@@ -158,7 +162,17 @@
     },
     "faqTitre": "Vos questions",
     "fin": "Une question avant de postuler ?",
-    "finLien": "Écrivez-nous"
+    "finLien": "Écrivez-nous",
+    "quiz": {
+      "titre": "Quel poste vous ressemble ?",
+      "intro": "Trois questions pour vous orienter. Le choix final vous appartient.",
+      "question": "Question",
+      "sur": "sur 3",
+      "resultat": "Le poste qui vous ressemble",
+      "postuler": "Postuler à ce poste",
+      "recommencer": "Recommencer",
+      "egalite": "Deux postes vous ressemblent autant : voici le premier, l'autre est juste à côté."
+    }
   },
   "metiers": {
     "surtitre": "Pour les marques",

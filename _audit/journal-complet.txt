@@ -1,0 +1,45 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 31 s
+… mesures
+  18/234
+  45/234
+  80/234
+  108/234
+  132/234
+  162/234
+  187/234
+  210/234
+  fait en 263 s
+… mesures:balayage
+  fait en 46 s
+… films
+  fait en 138 s
+… bords
+  fait en 64 s
+… parcours:intro
+  fait en 55 s
+… parcours:menu
+  fait en 5 s
+… parcours:liens
+  fait en 92 s
+… parcours:hauteur
+  fait en 40 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 12 s
+… fluidite
+  fait en 174 s
+… mouvement
+  fait en 97 s
+… vitesse
+  fait en 18 s
+… captures
+  fait en 131 s
+… safari
+  fait en 0 s
+
+Échecs : 0 · À regarder : 16 · Non lancé : 1
+Rapport : /home/claude/stratygo-maquette/_audit/rapport/rapport.md (passe 20261215-001407-complet)

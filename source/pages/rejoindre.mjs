@@ -11,7 +11,7 @@ export default (c) => {
   ${c.media({ nom: 'grok/vie-tournee', alt: c.s('rejoindre.alt'), cadrage: '50% 50%', priorite: true, classe: 'ouv-rejoindre-media', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-fx="zoom" data-fx-force="10" data-iris-centre' })}
   <div class="ouv-rejoindre-texte">
     <p class="surtitre">${c.t('rejoindre.surtitre')}</p>
-    <h1 data-anime="lignes">${c.t('rejoindre.titre1')} ${c.t('rejoindre.titre2')}</h1>
+    <h1 data-anime="lignes"><span class="ligne-bloc">${c.t('rejoindre.titre1')}</span> <span class="ligne-bloc">${c.t('rejoindre.titre2')}</span></h1>
     <p class="masque-ecran-bas">${c.t('rejoindre.texte')}</p>
     <p class="ouv-actions"><a class="bouton" href="#candidature" data-action-principale data-survol="magnetique">${c.t('rejoindre.action')}</a> <span class="pastille" data-info-cle>${c.t('rejoindre.info')}</span></p>
     <ul class="puces-postes" data-anime="cascade">${C.postes.map((p) => html`<li><a href="#${p.id}">${p.titre}</a></li>`)}</ul>
@@ -29,6 +29,31 @@ export default (c) => {
       <ul class="poste-missions" data-anime="cascade">${p.missions.map((m) => html`<li>${m}</li>`)}</ul>
       ${c.lien('rejoindre', { ancre: 'candidature', params: `poste=${p.id}`, classe: 'lien-fleche', texte: c.t('rejoindre.postulerPoste'), attrs: `aria-label="${c.s('rejoindre.postulerPoste')} : ${p.titre}"` })}
     </article>`)}
+  </div>
+</section>
+
+<section class="quiz fond-blanc" id="quiz">
+  <div class="conteneur quiz-grille">
+    <div class="quiz-tete">
+      <h2 data-anime="lignes">${c.t('rejoindre.quiz.titre')}</h2>
+      <p data-anime>${c.t('rejoindre.quiz.intro')}</p>
+      <ol class="quiz-points" aria-hidden="true">${C.rejoindre_quiz.map((q, i) => html`<li data-quiz-point="${i}"${i === 0 ? ' class="courant"' : ''}></li>`)}</ol>
+    </div>
+    <div class="quiz-scene" data-quiz>
+      ${C.rejoindre_quiz.map((q, i) => html`<fieldset class="quiz-question" data-quiz-question="${i}"${i ? ' hidden' : ''}>
+        <legend><span class="quiz-num">${c.t('rejoindre.quiz.question')} ${String(i + 1)} ${c.t('rejoindre.quiz.sur')}</span>${q.q}</legend>
+        <div class="quiz-reponses">${q.r.map((r) => html`<button type="button" class="quiz-reponse" data-poste="${r.p}">${r.t}</button>`)}</div>
+      </fieldset>`)}
+      <div class="quiz-resultat" data-quiz-resultat hidden tabindex="-1" aria-live="polite">
+        <span class="badge-cordon" aria-hidden="true"></span>
+        <div class="quiz-badge" data-effet="quiz-badge">
+          <p class="quiz-num">${c.t('rejoindre.quiz.resultat')}</p>
+          ${C.postes.map((p) => html`<div class="quiz-poste" data-quiz-poste="${p.id}" hidden><p class="badge-accroche">${p.accroche}</p><h3>${p.titre}</h3><p>${p.resume}</p></div>`)}
+          <p class="quiz-egalite" data-quiz-egalite hidden>${c.t('rejoindre.quiz.egalite')}</p>
+          <p class="quiz-actions"><a class="bouton" href="#candidature" data-quiz-postuler>${c.t('rejoindre.quiz.postuler')}</a> <button type="button" class="bouton bouton--contour" data-quiz-recommencer>${c.t('rejoindre.quiz.recommencer')}</button></p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 

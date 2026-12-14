@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Zilla Slab';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Inter Tight';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Zilla secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Inter secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#edf1f2">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -113,7 +113,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
   <div class="ouv-rejoindre-texte">
     <p class="surtitre">Recrutement</p>
-    <h1 data-anime="lignes">Trois postes. Un CDI pour chacun.</h1>
+    <h1 data-anime="lignes"><span class="ligne-bloc">Trois postes.</span> <span class="ligne-bloc">Un CDI pour chacun.</span></h1>
     <p class="masque-ecran-bas">Commercial, manager ou ADV : choisissez votre porte d&#39;entrée. Salaire attractif, commissions non plafonnées, challenges et bonus.</p>
     <p class="ouv-actions"><a class="bouton" href="#candidature" data-action-principale data-survol="magnetique">Postuler</a> <span class="pastille" data-info-cle>CDI pour chaque vendeur</span></p>
     <ul class="puces-postes" data-anime="cascade"><li><a href="#commercial">Commercial</a></li><li><a href="#manager">Manager</a></li><li><a href="#adv">ADV</a></li></ul>
@@ -144,6 +144,36 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <ul class="poste-missions" data-anime="cascade"><li>Veiller à la qualité des ventes</li><li>Assurer le back office des commerciaux</li><li>Suivre les ventes</li><li>Contrôle qualité et suivi des dossiers</li></ul>
       <a href="/rejoindre?poste=adv#candidature" class="lien-fleche" data-libelle="Rejoindre l&#39;équipe" aria-label="Postuler à ce poste : ADV">Postuler à ce poste</a>
     </article>
+  </div>
+</section>
+<section class="quiz fond-blanc" id="quiz">
+  <div class="conteneur quiz-grille">
+    <div class="quiz-tete">
+      <h2 data-anime="lignes">Quel poste vous ressemble ?</h2>
+      <p data-anime>Trois questions pour vous orienter. Le choix final vous appartient.</p>
+      <ol class="quiz-points" aria-hidden="true"><li data-quiz-point="0" class=&quot;courant&quot;></li><li data-quiz-point="1"></li><li data-quiz-point="2"></li></ol>
+    </div>
+    <div class="quiz-scene" data-quiz>
+      <fieldset class="quiz-question" data-quiz-question="0">
+        <legend><span class="quiz-num">Question 1 sur 3</span>Ce qui vous motive le plus ?</legend>
+        <div class="quiz-reponses"><button type="button" class="quiz-reponse" data-poste="commercial">Convaincre, en face à face</button><button type="button" class="quiz-reponse" data-poste="manager">Faire grandir une équipe</button><button type="button" class="quiz-reponse" data-poste="adv">Que chaque dossier soit carré</button></div>
+      </fieldset><fieldset class="quiz-question" data-quiz-question="1" hidden>
+        <legend><span class="quiz-num">Question 2 sur 3</span>Votre journée idéale ?</legend>
+        <div class="quiz-reponses"><button type="button" class="quiz-reponse" data-poste="commercial">Sur le terrain, de porte en porte</button><button type="button" class="quiz-reponse" data-poste="manager">Sur le terrain, à la tête de 4 à 8 commerciaux</button><button type="button" class="quiz-reponse" data-poste="adv">Au bureau, au cœur des ventes</button></div>
+      </fieldset><fieldset class="quiz-question" data-quiz-question="2" hidden>
+        <legend><span class="quiz-num">Question 3 sur 3</span>Ce que vous voulez apprendre ?</legend>
+        <div class="quiz-reponses"><button type="button" class="quiz-reponse" data-poste="commercial">La vente</button><button type="button" class="quiz-reponse" data-poste="manager">Le management</button><button type="button" class="quiz-reponse" data-poste="adv">La qualité et le suivi des ventes</button></div>
+      </fieldset>
+      <div class="quiz-resultat" data-quiz-resultat hidden tabindex="-1" aria-live="polite">
+        <span class="badge-cordon" aria-hidden="true"></span>
+        <div class="quiz-badge" data-effet="quiz-badge">
+          <p class="quiz-num">Le poste qui vous ressemble</p>
+          <div class="quiz-poste" data-quiz-poste="commercial" hidden><p class="badge-accroche">Au cœur du terrain</p><h3>Commercial</h3><p>Vous rencontrez les particuliers pour de grandes marques, avec des objectifs clairs.</p></div><div class="quiz-poste" data-quiz-poste="manager" hidden><p class="badge-accroche">Accompagner votre équipe</p><h3>Manager</h3><p>Vous recrutez, formez et animez une équipe de 4 à 8 commerciaux.</p></div><div class="quiz-poste" data-quiz-poste="adv" hidden><p class="badge-accroche">Au cœur des ventes</p><h3>ADV</h3><p>Vous veillez à la qualité des ventes et au suivi des dossiers.</p></div>
+          <p class="quiz-egalite" data-quiz-egalite hidden>Deux postes vous ressemblent autant : voici le premier, l&#39;autre est juste à côté.</p>
+          <p class="quiz-actions"><a class="bouton" href="#candidature" data-quiz-postuler>Postuler à ce poste</a> <button type="button" class="bouton bouton--contour" data-quiz-recommencer>Recommencer</button></p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 <section class="attend fond-sombre" id="attend">

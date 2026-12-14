@@ -40,6 +40,8 @@ export default (c) => html`
         <li><a href="https://fr-fr.facebook.com/stratygofrance/" target="_blank" rel="noopener">Facebook</a></li>
         <li><a href="https://www.youtube.com/channel/UCHQpOAugjchxfbLU_p3wctw" target="_blank" rel="noopener">YouTube</a></li>
       </ul>
+      ${c.media({ nom: 'vehicule', alt: c.s('accueil.appel.alt'), cadrage: '52% 60%', classe: 'contact-media', sizes: '(max-width: 860px) 100vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
+      <p class="contact-appel"><a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} · ${c.site.contact.telephone}</a></p>
     </div>
     <form class="formulaire carte-form" data-formulaire action="#" novalidate>
       <div class="champ"><label for="f-objet">${c.t('contact.objet')}</label>

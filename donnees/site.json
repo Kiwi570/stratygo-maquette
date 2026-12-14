@@ -2,7 +2,7 @@
   "nom": "Stratygo",
   "adresse": "https://stratygo-maquette.vercel.app",
   "siteActuel": "www.stratygo.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "rejoindre", "metiers", "vie-chez-stratygo", "contact"],
   "actionEntete": { "page": "rejoindre", "ancre": "candidature" },
