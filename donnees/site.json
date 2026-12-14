@@ -1,0 +1,15 @@
+{
+  "nom": "Stratygo",
+  "adresse": "https://stratygo-maquette.vercel.app",
+  "siteActuel": "www.stratygo.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "rejoindre", "metiers", "vie-chez-stratygo", "contact"],
+  "actionEntete": { "page": "rejoindre", "ancre": "candidature" },
+  "couleurs": { "fond": "#edf1f2", "texte": "#1f2124", "voile": "#26282b", "theme": "#edf1f2", "ouverture": "#26282b", "menu": "#26282b" },
+  "formeVoile": "glisse",
+  "contact": { "telephone": "09 54 45 77 85", "telephoneLien": "+33954457785", "email": "contact@stratygo.fr", "adresse": "13 avenue de la Créativité, 59650 Villeneuve-d'Ascq" },
+  "polices": ["/assets/fonts/zilla-slab-latin-700-normal.woff2", "/assets/fonts/inter-tight-latin-wght-normal.woff2"],
+  "imagePartage": "accueil-ouverture-1280.webp",
+  "curseur": false
+}

@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Stratygo",
+  "legalName": "STRATYGO SAS",
+  "url": "https://stratygo-maquette.vercel.app/",
+  "email": "contact@stratygo.fr",
+  "telephone": "+33954457785",
+  "address": { "@type": "PostalAddress", "streetAddress": "13 avenue de la Créativité", "postalCode": "59650", "addressLocality": "Villeneuve-d'Ascq", "addressCountry": "FR" },
+  "sameAs": ["https://www.linkedin.com/company/stratygo", "https://fr-fr.facebook.com/stratygofrance/", "https://www.youtube.com/channel/UCHQpOAugjchxfbLU_p3wctw"],
+  "description": "Force de vente en porte-à-porte : télécoms, énergie, domotique et collecte de dons. 380 vendeurs, 13 agences."
+}

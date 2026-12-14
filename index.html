@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stratygo · Force de vente en porte-à-porte, on recrute</title>
+<meta name="description" content="Stratygo recrute et forme des commerciaux de terrain pour la fibre, l&#39;énergie, le thermostat connecté et la collecte de dons. 380 vendeurs, 13 agences, un CDI pour chacun.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://stratygo-maquette.vercel.app/">
+<style>:root{--fond:#edf1f2;--texte:#1f2124;--voile-fond:#26282b;--ouverture-fond:#26282b;--menu-fond:#26282b}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Zilla Slab';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Inter Tight';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Zilla secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Inter secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#edf1f2">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stratygo">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Stratygo · Force de vente en porte-à-porte, on recrute">
+<meta property="og:description" content="Stratygo recrute et forme des commerciaux de terrain pour la fibre, l&#39;énergie, le thermostat connecté et la collecte de dons. 380 vendeurs, 13 agences, un CDI pour chacun.">
+<meta property="og:url" content="https://stratygo-maquette.vercel.app/">
+<meta property="og:image" content="https://stratygo-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un commercial Stratygo sonne à une porte de briques">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Stratygo","legalName":"STRATYGO SAS","url":"https://stratygo-maquette.vercel.app/","email":"contact@stratygo.fr","telephone":"+33954457785","address":{"@type":"PostalAddress","streetAddress":"13 avenue de la Créativité","postalCode":"59650","addressLocality":"Villeneuve-d'Ascq","addressCountry":"FR"},"sameAs":["https://www.linkedin.com/company/stratygo","https://fr-fr.facebook.com/stratygofrance/","https://www.youtube.com/channel/UCHQpOAugjchxfbLU_p3wctw"],"description":"Force de vente en porte-à-porte : télécoms, énergie, domotique et collecte de dons. 380 vendeurs, 13 agences."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="glisse" aria-hidden="true"><div class="voile-contenu"><svg class="voile-porte" viewBox="0 0 60 100" width="42" height="70"><rect x="2" y="2" width="56" height="96" rx="3" fill="#c8232c"/><rect x="10" y="12" width="40" height="34" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><rect x="10" y="54" width="40" height="36" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/><circle cx="48" cy="52" r="3.5" fill="#f4d58a"/></svg><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-porte" viewBox="0 0 60 100" width="60" height="100" data-ouverture-objet><rect class="op-cadre" x="2" y="2" width="56" height="96" rx="3" fill="none" stroke="#c8232c" stroke-width="4" pathLength="1"/><rect class="op-battant" x="2" y="2" width="56" height="96" rx="3" fill="#c8232c"/><circle cx="48" cy="52" r="3.5" fill="#f4d58a"/></svg>
+  <img class="ouverture-nom" src="/assets/images/logo-texte-clair.svg" alt="" width="2400" height="678">
+  <p class="ouverture-ligne">Force de vente en porte-à-porte : télécoms, énergie, domotique, caritatif.</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Stratygo" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-texte.svg" alt="" width="2400" height="678">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/rejoindre" data-libelle="Rejoindre l&#39;équipe">Rejoindre l&#39;équipe</a></li><li><a href="/metiers" data-libelle="Nos métiers">Nos métiers</a></li><li><a href="/vie-chez-stratygo" data-libelle="La vie chez Stratygo">La vie chez Stratygo</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/rejoindre#candidature" data-libelle="Rejoindre l&#39;équipe">Postuler</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/rejoindre" class="menu-lien" data-libelle="Rejoindre l&#39;équipe">Rejoindre l&#39;équipe</a></li><li style="--i:2"><a href="/metiers" class="menu-lien" data-libelle="Nos métiers">Nos métiers</a></li><li style="--i:3"><a href="/vie-chez-stratygo" class="menu-lien" data-libelle="La vie chez Stratygo">La vie chez Stratygo</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33954457785">Appeler 09 54 45 77 85</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <figure class="media hero-media" data-grok data-prioritaire style="--cadrage:62% 50%;--cadrage-mobile:72% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1280.webp 1280w, /assets/images/grok/accueil-ouverture-1920.webp 1920w" sizes="100vw" alt="Une porte, puis une autre. Puis une carrière." width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <span class="hero-lumiere" data-effet="lumiere" aria-hidden="true"></span>
+  <span class="hero-toc" data-iris-centre aria-hidden="true"><i></i><i></i></span>
+  <div class="hero-texte conteneur">
+    <p class="surtitre hero-sur">Force de vente en porte-à-porte</p>
+    <h1 class="hero-titre"><span class="hero-ligne">Une porte, puis une autre.</span> <span class="hero-ligne">Puis une carrière.</span></h1>
+    <p class="hero-intro masque-ecran-bas">Stratygo recrute et forme des commerciaux de terrain pour de grandes marques : la fibre, l&#39;énergie, le thermostat connecté et la collecte de dons.</p>
+    <p class="hero-actions">
+      <a href="/rejoindre" class="bouton" data-libelle="Rejoindre l&#39;équipe" data-action-principale data-survol="magnetique">Rejoindre l&#39;équipe</a>
+      <a href="/metiers" class="bouton bouton--clair" data-libelle="Nos métiers">Vous êtes une marque ?</a>
+    </p>
+    <p class="hero-info" data-info-cle>380 vendeurs · 13 agences · un CDI pour chacun</p>
+  </div>
+</section>
+<section class="tournee" id="tournee" data-moment data-scene data-entete-cache data-masque-barre aria-labelledby="tournee-titre">
+  <div class="tournee-cadre" data-collant>
+    <div class="tournee-haut">
+      <div class="tournee-tete">
+        <h2 id="tournee-titre">La tournée</h2>
+        <p class="tournee-intro masque-ecran-bas">Quatre portes, quatre métiers, et derrière chacune une grande marque.</p>
+        <div class="carnet" aria-hidden="true">
+          <span class="carnet-titre">Carnet de tournée</span>
+          <span class="carnet-etat" data-carnet-etat data-porte="Porte" data-sur="sur 4" data-depart="Départ" data-fin="Fin">Départ</span>
+          <span class="carnet-cases"><i data-case="1"></i><i data-case="2"></i><i data-case="3"></i><i data-case="4"></i></span>
+        </div>
+      </div>
+      <div class="fiches">
+        <article class="fiche actif" data-fiche="0">
+          <p class="fiche-sur">À l&#39;agence</p>
+          <h3>Départ en équipe</h3>
+          <p class="fiche-texte">L&#39;équipe quitte l&#39;agence avec son manager. La tournée commence à la première porte.</p>
+        </article><article class="fiche" data-fiche="1">
+          <p class="fiche-sur">Porte 1 · Les télécoms</p>
+          <h3>La fibre</h3>
+          <p class="fiche-texte">Nous présentons les offres fibre de Free aux particuliers, avec l&#39;accréditation de l&#39;opérateur.</p>
+          <div class="fiche-logo"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-free-320.webp" srcset="/assets/images/client-free-160.webp 160w, /assets/images/client-free-320.webp 320w" sizes="160px" alt="Free" width="320" height="134" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        </article><article class="fiche" data-fiche="2">
+          <p class="fiche-sur">Porte 2 · L&#39;énergie</p>
+          <h3>Gaz et électricité</h3>
+          <p class="fiche-texte">Abonnements de gaz et d&#39;électricité, énergies renouvelables : les offres d&#39;Eni Plenitude.</p>
+          <div class="fiche-logo"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-plenitude-320.webp" srcset="/assets/images/client-plenitude-160.webp 160w, /assets/images/client-plenitude-320.webp 320w" sizes="160px" alt="Eni Plenitude" width="320" height="313" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        </article><article class="fiche" data-fiche="3">
+          <p class="fiche-sur">Porte 3 · La domotique</p>
+          <h3>Le thermostat connecté</h3>
+          <p class="fiche-texte">Pour mieux piloter son chauffage, nous présentons le thermostat connecté de Tiko.</p>
+          <div class="fiche-logo"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-tiko-320.webp" srcset="/assets/images/client-tiko-160.webp 160w, /assets/images/client-tiko-320.webp 320w" sizes="160px" alt="Tiko" width="320" height="157" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        </article><article class="fiche" data-fiche="4">
+          <p class="fiche-sur">Porte 4 · Le caritatif</p>
+          <h3>Care by Stratygo</h3>
+          <p class="fiche-texte">Notre savoir-faire au service d&#39;associations à but non lucratif, pour collecter des dons, comme pour l&#39;association Valentin Haüy.</p>
+          <div class="fiche-logo"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-valentin-hauy-320.webp" srcset="/assets/images/client-valentin-hauy-160.webp 160w, /assets/images/client-valentin-hauy-320.webp 320w" sizes="160px" alt="Association Valentin Haüy" width="320" height="201" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        </article>
+        <article class="fiche fiche--fin" data-fiche="5">
+          <p class="fiche-sur">Fin de tournée</p>
+          <h3>Et chaque année, ça donne :</h3>
+          <ul class="fiche-chiffres"><li><b>380</b><span>vendeurs</span></li><li><b>13</b><span>agences</span></li><li><b>76</b><span>arrondissements</span></li><li><b>83 000</b><span>ventes par an</span></li></ul>
+          <p class="fiche-actions"><a href="/rejoindre" class="bouton" data-libelle="Rejoindre l&#39;équipe">Choisir mon poste</a> <a href="/metiers#partenariat" class="lien-fleche" data-libelle="Nos métiers">Confier une campagne</a></p>
+        </article>
+      </div>
+    </div>
+    <div class="rue-fenetre" aria-hidden="true">
+      <div class="rue" data-effet="tournee">
+        <img src="/assets/images/rue.svg" alt="" width="5600" height="1000" loading="eager" decoding="async">
+        <svg class="rue-portes" viewBox="0 0 5600 1000" preserveAspectRatio="none"><g class="porte" style="--o: var(--p1, 0)"><rect x="1202" y="656" width="96" height="204" fill="#f4c46a"/><rect x="1202" y="830" width="96" height="30" fill="#e9a94b"/><path d="M1220 742 a42 42 0 0 1 60 0 M1231 756 a27 27 0 0 1 38 0 M1242 770 a12 12 0 0 1 16 0" fill="none" stroke="#26282b" stroke-width="7" stroke-linecap="round"/><circle cx="1250" cy="786" r="6" fill="#26282b"/><g class="porte-battant"><rect x="1202" y="656" width="96" height="204" fill="#c8232c"/><rect x="1216" y="674" width="68" height="70" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><rect x="1216" y="760" width="68" height="80" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><circle cx="1282" cy="760" r="6" fill="#f4d58a"/></g></g><g class="porte" style="--o: var(--p2, 0)"><rect x="2202" y="656" width="96" height="204" fill="#f4c46a"/><rect x="2202" y="830" width="96" height="30" fill="#e9a94b"/><path d="M2256 716 L2228 766 H2248 L2240 806 L2274 750 H2252 Z" fill="#26282b"/><g class="porte-battant"><rect x="2202" y="656" width="96" height="204" fill="#c8232c"/><rect x="2216" y="674" width="68" height="70" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><rect x="2216" y="760" width="68" height="80" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><circle cx="2282" cy="760" r="6" fill="#f4d58a"/></g></g><g class="porte" style="--o: var(--p3, 0)"><rect x="3202" y="656" width="96" height="204" fill="#f4c46a"/><rect x="3202" y="830" width="96" height="30" fill="#e9a94b"/><circle cx="3250" cy="762" r="30" fill="none" stroke="#26282b" stroke-width="7"/><path d="M3250 762 L3266 746" stroke="#c8232c" stroke-width="7" stroke-linecap="round"/><circle cx="3250" cy="762" r="6" fill="#26282b"/><g class="porte-battant"><rect x="3202" y="656" width="96" height="204" fill="#c8232c"/><rect x="3216" y="674" width="68" height="70" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><rect x="3216" y="760" width="68" height="80" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><circle cx="3282" cy="760" r="6" fill="#f4d58a"/></g></g><g class="porte" style="--o: var(--p4, 0)"><rect x="4202" y="656" width="96" height="204" fill="#f4c46a"/><rect x="4202" y="830" width="96" height="30" fill="#e9a94b"/><path d="M4250 796 C4206 768 4216 722 4250 742 C4284 722 4294 768 4250 796 Z" fill="#c8232c"/><g class="porte-battant"><rect x="4202" y="656" width="96" height="204" fill="#c8232c"/><rect x="4216" y="674" width="68" height="70" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><rect x="4216" y="760" width="68" height="80" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><circle cx="4282" cy="760" r="6" fill="#f4d58a"/></g></g></svg>
+        <svg class="vendeur" viewBox="0 0 120 230" aria-hidden="true">
+<g class="v-corps">
+<g class="v-jambe v-jambe--arriere"><rect x="50" y="128" width="17" height="80" rx="8" fill="#2c3440"/><rect x="48" y="200" width="30" height="13" rx="6" fill="#f2f2f0"/></g>
+<g class="v-bras v-bras--arriere"><rect x="52" y="74" width="13" height="56" rx="6" fill="#6b4c39"/></g>
+<rect x="40" y="66" width="40" height="70" rx="14" fill="#7a5a44"/>
+<rect x="44" y="118" width="34" height="22" rx="6" fill="#2c3440"/>
+<g class="v-jambe v-jambe--avant"><rect x="52" y="128" width="17" height="80" rx="8" fill="#343e4c"/><rect x="50" y="200" width="30" height="13" rx="6" fill="#ffffff"/></g>
+<rect x="56" y="52" width="12" height="16" fill="#c68b6a"/>
+<circle cx="62" cy="36" r="20" fill="#c68b6a"/>
+<path d="M42 34 a20 20 0 0 1 38 -8 q-10 -4 -18 2 q-8 -2 -20 6z" fill="#2b2420"/>
+<rect x="74" y="78" width="10" height="34" rx="2" fill="#26282b"/>
+<g class="v-bras v-bras--avant"><rect x="58" y="72" width="14" height="56" rx="7" fill="#7a5a44"/><circle cx="65" cy="128" r="7" fill="#c68b6a"/></g>
+</g></svg>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="pourquoi conteneur" id="pourquoi">
+  <div class="section-tete">
+    <h2 data-anime="lignes">Pourquoi nous rejoindre</h2>
+    <p data-anime>Ce que Stratygo promet à chaque vendeur, sans petites lignes.</p>
+  </div>
+  <ul class="atouts" data-anime="cascade">
+    <li class="atout atout--sans-plafond">
+      <div class="atout-dessin"><svg viewBox="0 0 160 120" aria-hidden="true"><path d="M20 30H140" stroke="#26282b" stroke-width="3" stroke-dasharray="6 6"/><g class="jauge" data-effet="sans-plafond"><rect x="56" y="10" width="48" height="104" rx="6" fill="#c8232c"/></g><rect x="40" y="112" width="80" height="6" rx="3" fill="#26282b"/></svg></div>
+      <h3>Salaire</h3><p>Un salaire attractif, et des commissions non plafonnées.</p>
+    </li><li class="atout atout--podium">
+      <div class="atout-dessin"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="20" y="78" width="40" height="36" fill="#cfd5d8"/><rect x="60" y="62" width="40" height="52" fill="#26282b"/><rect x="100" y="88" width="40" height="26" fill="#cfd5d8"/><g class="trophee" data-effet="podium"><path d="M66 18h28v14a14 14 0 0 1-28 0z" fill="#c8232c"/><path d="M66 22h-8a8 8 0 0 0 8 12M94 22h8a8 8 0 0 1-8 12" fill="none" stroke="#c8232c" stroke-width="4"/><rect x="76" y="44" width="8" height="10" fill="#c8232c"/><rect x="70" y="53" width="20" height="6" rx="2" fill="#c8232c"/></g></svg></div>
+      <h3>Challenges</h3><p>Des challenges et des bonus, toute l&#39;année, en équipe.</p>
+    </li><li class="atout atout--signature">
+      <div class="atout-dessin"><svg viewBox="0 0 160 120" aria-hidden="true"><rect x="22" y="10" width="116" height="100" rx="4" fill="#fff" stroke="#cfd5d8" stroke-width="2"/><path d="M36 30H124M36 42H110M36 54H118" stroke="#cfd5d8" stroke-width="4"/><text x="36" y="76" font-size="13" font-weight="700" fill="#26282b" font-family="Zilla Slab, Georgia, serif">CDI</text><path class="trait-signature" data-effet="signature" d="M40 98c8-14 14-14 12 0s8-18 16-10 4 12 12 2 10-8 14 0 10-4 22-6" fill="none" stroke="#c8232c" stroke-width="3" stroke-linecap="round" pathLength="1"/></svg></div>
+      <h3>CDI</h3><p>Un CDI pour chaque vendeur.</p>
+    </li><li class="atout atout--escalier">
+      <div class="atout-dessin"><svg viewBox="0 0 160 120" aria-hidden="true"><path class="marches" data-effet="escalier" d="M20 106H60V78H100V50H140V22" fill="none" stroke="#26282b" stroke-width="6" stroke-linejoin="round" pathLength="1"/><circle class="marche-point" cx="140" cy="22" r="8" fill="#c8232c"/></svg></div>
+      <h3>Carrière</h3><p>Une évolution possible vers manager, puis directeur d&#39;agence.</p>
+    </li>
+  </ul>
+</section>
+<section class="journee fond-blanc" id="journee">
+  <div class="conteneur journee-grille">
+    <figure class="media journee-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:51% 30%">
+  <picture>
+    <img src="/assets/images/equipe-1280.webp" srcset="/assets/images/equipe-640.webp 640w, /assets/images/equipe-1280.webp 1280w, /assets/images/equipe-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 55vw" alt="Six membres de l&#39;équipe Stratygo en polo, devant le fond étoilé de la marque" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="journee-texte">
+      <p class="surtitre">La journée</p>
+      <h2 data-anime="lignes">Un brief, un café, puis la tournée.</h2>
+      <p data-anime>Chaque journée commence à l&#39;agence. Ensuite, l&#39;équipe part avec son manager pour une balade enrichissante : on apprend sur le terrain, à plusieurs.</p>
+      <figure class="devise">
+        <div class="tasse" data-effet="cafe" aria-hidden="true"><i></i><i></i><i></i><svg viewBox="0 0 60 50"><path d="M6 10h38v20a16 16 0 0 1-16 16h-6A16 16 0 0 1 6 30z" fill="#c8232c"/><path d="M44 16h5a8 8 0 0 1 0 16h-5" fill="none" stroke="#c8232c" stroke-width="5"/></svg></div>
+        <blockquote data-anime="mots">«&nbsp;L&#39;important ce ne sont pas vos qualités ou vos défauts, mais ce que vous en faites !&nbsp;»</blockquote>
+        <figcaption>La devise de Stratygo</figcaption>
+      </figure>
+      <p><a href="/vie-chez-stratygo" class="lien-fleche" data-libelle="La vie chez Stratygo">La vie chez Stratygo</a></p>
+    </div>
+  </div>
+</section>
+<section class="postes conteneur" id="postes">
+  <div class="section-tete">
+    <h2 data-anime="lignes">Trois façons d&#39;entrer</h2>
+    <p data-anime>Trois postes, un CDI pour chacun.</p>
+  </div>
+  <ul class="badges">
+    <li class="badge" style="--i:0">
+      <span class="badge-cordon" aria-hidden="true"></span>
+      <div class="badge-carte" data-effet="badges">
+        <p class="badge-accroche">Au cœur du terrain</p>
+        <h3>Commercial</h3>
+        <p>Vous rencontrez les particuliers pour de grandes marques, avec des objectifs clairs.</p>
+        <a href="/rejoindre#commercial" class="lien-fleche" data-libelle="Rejoindre l&#39;équipe" aria-label="Voir le poste : Commercial">Voir le poste</a>
+      </div>
+    </li><li class="badge" style="--i:1">
+      <span class="badge-cordon" aria-hidden="true"></span>
+      <div class="badge-carte" data-effet="badges">
+        <p class="badge-accroche">Accompagner votre équipe</p>
+        <h3>Manager</h3>
+        <p>Vous recrutez, formez et animez une équipe de 4 à 8 commerciaux.</p>
+        <a href="/rejoindre#manager" class="lien-fleche" data-libelle="Rejoindre l&#39;équipe" aria-label="Voir le poste : Manager">Voir le poste</a>
+      </div>
+    </li><li class="badge" style="--i:2">
+      <span class="badge-cordon" aria-hidden="true"></span>
+      <div class="badge-carte" data-effet="badges">
+        <p class="badge-accroche">Au cœur des ventes</p>
+        <h3>ADV</h3>
+        <p>Vous veillez à la qualité des ventes et au suivi des dossiers.</p>
+        <a href="/rejoindre#adv" class="lien-fleche" data-libelle="Rejoindre l&#39;équipe" aria-label="Voir le poste : ADV">Voir le poste</a>
+      </div>
+    </li>
+  </ul>
+</section>
+<section class="marques fond-sombre" id="marques">
+  <div class="conteneur marques-grille">
+    <div>
+      <p class="surtitre">Pour les marques</p>
+      <h2 data-anime="lignes">Vous cherchez une force de vente ?</h2>
+      <p data-anime>Nous recrutons, formons et encadrons les commerciaux qui frappent à la porte de vos futurs clients. Chaque vente passe ensuite par notre administration des ventes : contrôle qualité et suivi des dossiers.</p>
+      <p data-anime><a href="/metiers#partenariat" class="bouton" data-libelle="Nos métiers">Confier une campagne</a></p>
+    </div>
+    <div class="carnet-logos">
+      <p class="carnet-logos-titre">Ils nous confient leur terrain</p>
+      <ul class="tampons">
+        <li style="--i:0" data-effet="tampons"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-free-320.webp" srcset="/assets/images/client-free-160.webp 160w, /assets/images/client-free-320.webp 320w" sizes="160px" alt="Free" width="320" height="134" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li style="--i:1" data-effet="tampons"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-plenitude-320.webp" srcset="/assets/images/client-plenitude-160.webp 160w, /assets/images/client-plenitude-320.webp 320w" sizes="160px" alt="Eni Plenitude" width="320" height="313" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li style="--i:2" data-effet="tampons"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-tiko-320.webp" srcset="/assets/images/client-tiko-160.webp 160w, /assets/images/client-tiko-320.webp 320w" sizes="160px" alt="Tiko" width="320" height="157" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li style="--i:3" data-effet="tampons"><figure class="media logo-client" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/client-valentin-hauy-320.webp" srcset="/assets/images/client-valentin-hauy-160.webp 160w, /assets/images/client-valentin-hauy-320.webp 320w" sizes="160px" alt="Association Valentin Haüy" width="320" height="201" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+      </ul>
+      <p class="carnet-logos-pied">Accréditations Free et caritative</p>
+    </div>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <div class="conteneur appel-grille">
+    <div>
+      <h2 data-anime="lignes">Et si vous rejoigniez notre équipe ?</h2>
+      <p data-anime>La question est écrite sur nos voitures. Pour y répondre, trois étapes : le poste, vos disponibilités, vos coordonnées.</p>
+      <p class="appel-actions" data-anime><a href="/rejoindre#candidature" class="bouton" data-libelle="Rejoindre l&#39;équipe" data-survol="magnetique">Postuler</a> <a href="/contact" class="bouton bouton--contour" data-libelle="Contact">Nous écrire</a></p>
+    </div>
+    <div class="appel-route" data-effet="voiture">
+      <figure class="media appel-media" style="--cadrage:52% 60%">
+  <picture>
+    <img src="/assets/images/vehicule-1168.webp" srcset="/assets/images/vehicule-480.webp 480w, /assets/images/vehicule-640.webp 640w, /assets/images/vehicule-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 50vw" alt="Véhicule Stratygo floqué « Et si vous rejoigniez notre équipe ? »" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <p><img class="pied-logo" src="/assets/images/logo-texte.svg" alt="Stratygo" width="2400" height="678"></p>
+      <p>13 avenue de la Créativité, 59650 Villeneuve-d&#39;Ascq<br><a href="tel:+33954457785">09 54 45 77 85</a><br><a href="mailto:contact@stratygo.fr">contact@stratygo.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/rejoindre" data-libelle="Rejoindre l&#39;équipe">Rejoindre l&#39;équipe</a></li><li><a href="/metiers" data-libelle="Nos métiers">Nos métiers</a></li><li><a href="/vie-chez-stratygo" data-libelle="La vie chez Stratygo">La vie chez Stratygo</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Nous suivre</strong></p>
+      <ul>
+        <li><a href="https://www.linkedin.com/company/stratygo" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://fr-fr.facebook.com/stratygofrance/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.youtube.com/channel/UCHQpOAugjchxfbLU_p3wctw" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de démonstration : les formulaires sont simulés, rien n&#39;est envoyé.</p><p><span class="a-completer">Mentions légales · à compléter</span> · <span class="a-completer">Politique de confidentialité · à compléter</span></p><p>© STRATYGO SAS</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33954457785">Appeler</a>
+  <a class="bouton" href="/rejoindre#candidature" data-libelle="Rejoindre l&#39;équipe">Postuler</a>
+</div>
+</body>
+</html>

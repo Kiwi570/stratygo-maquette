@@ -1,0 +1,1066 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Stratygo, accélérateur de ventes",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "72e52dae07250521",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 8954,
+      "logo-480.webp": 18544
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Stratygo, accélérateur de ventes\", sizes: '240px' })"
+  },
+  "client-free": {
+    "nom": "client-free",
+    "source": "recu/logo-sombre-4.png",
+    "role": "logo-client",
+    "alt": "Free",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "6648481e8d789295",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "client-free-160.webp",
+      "client-free-320.webp"
+    ],
+    "poids": {
+      "client-free-160.webp": 3688,
+      "client-free-320.webp": 7542
+    },
+    "media": "c.media({ nom: 'client-free', alt: \"Free\", sizes: '160px' })"
+  },
+  "client-plenitude": {
+    "nom": "client-plenitude",
+    "source": "recu/logo-sombre-2.png",
+    "role": "logo-client",
+    "alt": "Eni Plenitude",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "f271099c0306106c",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "client-plenitude-160.webp",
+      "client-plenitude-320.webp"
+    ],
+    "poids": {
+      "client-plenitude-160.webp": 7874,
+      "client-plenitude-320.webp": 17232
+    },
+    "media": "c.media({ nom: 'client-plenitude', alt: \"Eni Plenitude\", sizes: '160px' })"
+  },
+  "client-tiko": {
+    "nom": "client-tiko",
+    "source": "recu/logo-sombre-5.png",
+    "role": "logo-client",
+    "alt": "Tiko",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "abf82bea56b2dde5",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "client-tiko-160.webp",
+      "client-tiko-320.webp"
+    ],
+    "poids": {
+      "client-tiko-160.webp": 3636,
+      "client-tiko-320.webp": 6718
+    },
+    "media": "c.media({ nom: 'client-tiko', alt: \"Tiko\", sizes: '160px' })"
+  },
+  "client-valentin-hauy": {
+    "nom": "client-valentin-hauy",
+    "source": "recu/logo-sombre-6.png",
+    "role": "logo-client",
+    "alt": "Association Valentin Haüy",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "6b4b03d018eab28b",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "client-valentin-hauy-160.webp",
+      "client-valentin-hauy-320.webp"
+    ],
+    "poids": {
+      "client-valentin-hauy-160.webp": 10554,
+      "client-valentin-hauy-320.webp": 21330
+    },
+    "media": "c.media({ nom: 'client-valentin-hauy', alt: \"Association Valentin Haüy\", sizes: '160px' })"
+  },
+  "membre-cncef": {
+    "nom": "membre-cncef",
+    "source": "recu/contactez-nous-2.png",
+    "role": "logo-client",
+    "alt": "CNCEF",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "0874e93d3dbf69f8",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "membre-cncef-160.webp",
+      "membre-cncef-320.webp"
+    ],
+    "poids": {
+      "membre-cncef-160.webp": 3048,
+      "membre-cncef-320.webp": 6788
+    },
+    "media": "c.media({ nom: 'membre-cncef', alt: \"CNCEF\", sizes: '160px' })"
+  },
+  "membre-orias": {
+    "nom": "membre-orias",
+    "source": "recu/contactez-nous-3.png",
+    "role": "logo-client",
+    "alt": "ORIAS",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "a668c1c363eaa155",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "membre-orias-160.webp",
+      "membre-orias-320.webp"
+    ],
+    "poids": {
+      "membre-orias-160.webp": 2806,
+      "membre-orias-320.webp": 7264
+    },
+    "media": "c.media({ nom: 'membre-orias', alt: \"ORIAS\", sizes: '160px' })"
+  },
+  "equipe": {
+    "nom": "equipe",
+    "source": "recu/equipe.jpg",
+    "role": "carte-service",
+    "alt": "Six membres de l'équipe Stratygo en polo, devant le fond étoilé de la marque",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0c65111074ca4e4f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 30%",
+    "sujet": {
+      "x": 0.2,
+      "y": 1.1,
+      "l": 99.3,
+      "h": 98.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equipe-640.webp",
+      "equipe-1280.webp",
+      "equipe-1600.webp"
+    ],
+    "poids": {
+      "equipe-640.webp": 23928,
+      "equipe-1280.webp": 61748,
+      "equipe-1600.webp": 87818
+    },
+    "media": "c.media({ nom: 'equipe', alt: \"Six membres de l'équipe Stratygo en polo, devant le fond étoilé de la marque\", cadrage: '51% 30%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 9' })"
+  },
+  "vehicule": {
+    "nom": "vehicule",
+    "source": "recu/equipe-2.jpg",
+    "role": "carte-service",
+    "alt": "Véhicule Stratygo floqué « Et si vous rejoigniez notre équipe ? »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0fe4642984f92610",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 23.8,
+      "l": 100,
+      "h": 70.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 188,
+      "top": 0,
+      "width": 1620,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "vehicule-480.webp",
+      "vehicule-640.webp",
+      "vehicule-1168.webp"
+    ],
+    "poids": {
+      "vehicule-480.webp": 26848,
+      "vehicule-640.webp": 44230,
+      "vehicule-1168.webp": 115660
+    },
+    "media": "c.media({ nom: 'vehicule', alt: \"Véhicule Stratygo floqué « Et si vous rejoigniez notre équipe ? »\", cadrage: '50% 60%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un commercial de dos, tablette sous le bras, sonne à la porte d'une maison de briques",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4886991f713c999b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "54% 44%"
+    },
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 29324,
+      "grok/accueil-ouverture-1280.webp": 81462,
+      "grok/accueil-ouverture-1920.webp": 133586,
+      "grok/accueil-ouverture-mobile-640.webp": 69856,
+      "grok/accueil-ouverture-mobile-1080.webp": 141470
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Un commercial de dos, tablette sous le bras, sonne à la porte d'une maison de briques\", cadrage: '47% 45%', cadrageMobile: '54% 44%', sizes: '100vw', priorite: true })"
+  },
+  "grok/metiers-ouverture": {
+    "nom": "grok/metiers-ouverture",
+    "source": "recu/grok/metiers-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une rue de maisons de briques au crépuscule, fenêtres allumées",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e5f081e1922ef9f9",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 43%"
+    },
+    "cadrage": "31% 22%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 78.1,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/metiers-ouverture-640.webp",
+      "grok/metiers-ouverture-1280.webp",
+      "grok/metiers-ouverture-1920.webp",
+      "grok/metiers-ouverture-mobile-640.webp",
+      "grok/metiers-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/metiers-ouverture-640.webp": 17712,
+      "grok/metiers-ouverture-1280.webp": 52190,
+      "grok/metiers-ouverture-1920.webp": 92138,
+      "grok/metiers-ouverture-mobile-640.webp": 67294,
+      "grok/metiers-ouverture-mobile-1080.webp": 142846
+    },
+    "media": "c.media({ nom: 'grok/metiers-ouverture', alt: \"Une rue de maisons de briques au crépuscule, fenêtres allumées\", cadrage: '31% 22%', cadrageMobile: '51% 43%', sizes: '100vw', priorite: true })"
+  },
+  "grok/vie-ouverture": {
+    "nom": "grok/vie-ouverture",
+    "source": "recu/grok/vie-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Le brief du matin : gobelets de café et carnets sur une grande table",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "3629374117ce1768",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "47% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/vie-ouverture-640.webp",
+      "grok/vie-ouverture-1280.webp",
+      "grok/vie-ouverture-1920.webp",
+      "grok/vie-ouverture-mobile-640.webp",
+      "grok/vie-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/vie-ouverture-640.webp": 17998,
+      "grok/vie-ouverture-1280.webp": 46920,
+      "grok/vie-ouverture-1920.webp": 84422,
+      "grok/vie-ouverture-mobile-640.webp": 61422,
+      "grok/vie-ouverture-mobile-1080.webp": 123806
+    },
+    "media": "c.media({ nom: 'grok/vie-ouverture', alt: \"Le brief du matin : gobelets de café et carnets sur une grande table\", cadrage: '47% 46%', cadrageMobile: '50% 58%', sizes: '100vw', priorite: true })"
+  },
+  "grok/vie-tournee": {
+    "nom": "grok/vie-tournee",
+    "source": "recu/grok/vie-tournee.jpg",
+    "role": "carte-service",
+    "alt": "Deux commerciaux de dos marchent dans une rue de briques",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "a0ed4f732b7d3fdc",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "67% 32%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 90.6,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/vie-tournee-640.webp",
+      "grok/vie-tournee-960.webp",
+      "grok/vie-tournee-1280.webp",
+      "grok/vie-tournee-1600.webp"
+    ],
+    "poids": {
+      "grok/vie-tournee-640.webp": 40250,
+      "grok/vie-tournee-960.webp": 77688,
+      "grok/vie-tournee-1280.webp": 121372,
+      "grok/vie-tournee-1600.webp": 162584
+    },
+    "media": "c.media({ nom: 'grok/vie-tournee', alt: \"Deux commerciaux de dos marchent dans une rue de briques\", cadrage: '67% 32%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/metiers-telecoms": {
+    "nom": "grok/metiers-telecoms",
+    "source": "recu/grok/metiers-telecoms.jpg",
+    "role": "carte-service",
+    "alt": "Fibres optiques qui s'allument dans l'obscurité",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d1c99d24751068ae",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "38% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 13.6,
+      "l": 62.5,
+      "h": 59.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metiers-telecoms-480.webp",
+      "grok/metiers-telecoms-640.webp",
+      "grok/metiers-telecoms-1168.webp"
+    ],
+    "poids": {
+      "grok/metiers-telecoms-480.webp": 8360,
+      "grok/metiers-telecoms-640.webp": 12360,
+      "grok/metiers-telecoms-1168.webp": 26682
+    },
+    "media": "c.media({ nom: 'grok/metiers-telecoms', alt: \"Fibres optiques qui s'allument dans l'obscurité\", cadrage: '38% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/metiers-energie": {
+    "nom": "grok/metiers-energie",
+    "source": "recu/grok/metiers-energie.jpg",
+    "role": "carte-service",
+    "alt": "Une ampoule à filament allumée au-dessus d'une table de cuisine",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "ea0f8ea04a6120c0",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "71% 36%",
+    "sujet": {
+      "x": 40.6,
+      "y": 13.6,
+      "l": 46.9,
+      "h": 40.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metiers-energie-480.webp",
+      "grok/metiers-energie-640.webp",
+      "grok/metiers-energie-1168.webp"
+    ],
+    "poids": {
+      "grok/metiers-energie-480.webp": 9102,
+      "grok/metiers-energie-640.webp": 15050,
+      "grok/metiers-energie-1168.webp": 42130
+    },
+    "media": "c.media({ nom: 'grok/metiers-energie', alt: \"Une ampoule à filament allumée au-dessus d'une table de cuisine\", cadrage: '71% 36%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/metiers-domotique": {
+    "nom": "grok/metiers-domotique",
+    "source": "recu/grok/metiers-domotique.jpg",
+    "role": "carte-service",
+    "alt": "Un radiateur sous une fenêtre, dans un salon chaud le soir",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "10f8e0c6974aa0ac",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "34% 25%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 87.5,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metiers-domotique-480.webp",
+      "grok/metiers-domotique-640.webp",
+      "grok/metiers-domotique-1168.webp"
+    ],
+    "poids": {
+      "grok/metiers-domotique-480.webp": 16680,
+      "grok/metiers-domotique-640.webp": 27214,
+      "grok/metiers-domotique-1168.webp": 80666
+    },
+    "media": "c.media({ nom: 'grok/metiers-domotique', alt: \"Un radiateur sous une fenêtre, dans un salon chaud le soir\", cadrage: '34% 25%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/metiers-caritatif": {
+    "nom": "grok/metiers-caritatif",
+    "source": "recu/grok/metiers-caritatif.jpg",
+    "role": "carte-service",
+    "alt": "Une porte entrouverte d'où sort une lumière chaude, au crépuscule",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "4654809244b65e8b",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "22% 16%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 78.1,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/metiers-caritatif-480.webp",
+      "grok/metiers-caritatif-640.webp",
+      "grok/metiers-caritatif-1168.webp"
+    ],
+    "poids": {
+      "grok/metiers-caritatif-480.webp": 22642,
+      "grok/metiers-caritatif-640.webp": 38264,
+      "grok/metiers-caritatif-1168.webp": 103518
+    },
+    "media": "c.media({ nom: 'grok/metiers-caritatif', alt: \"Une porte entrouverte d'où sort une lumière chaude, au crépuscule\", cadrage: '22% 16%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Une porte close, un paillasson et une feuille morte",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "87d99990360ea33e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 18%"
+    },
+    "cadrage": "25% 18%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 93.8,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1600.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 38134,
+      "grok/page-404-1280.webp": 126046,
+      "grok/page-404-1600.webp": 172706,
+      "grok/page-404-mobile-640.webp": 61566
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une porte close, un paillasson et une feuille morte\", cadrage: '25% 18%', cadrageMobile: '50% 18%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "accueil_tournee_etapes": [
+    {
+      "surtitre": "À l'agence",
+      "titre": "Départ en équipe",
+      "texte": "L'équipe quitte l'agence avec son manager. La tournée commence à la première porte."
+    },
+    {
+      "surtitre": "Porte 1 · Les télécoms",
+      "titre": "La fibre",
+      "texte": "Nous présentons les offres fibre de Free aux particuliers, avec l'accréditation de l'opérateur.",
+      "logo": "client-free",
+      "alt": "Free"
+    },
+    {
+      "surtitre": "Porte 2 · L'énergie",
+      "titre": "Gaz et électricité",
+      "texte": "Abonnements de gaz et d'électricité, énergies renouvelables : les offres d'Eni Plenitude.",
+      "logo": "client-plenitude",
+      "alt": "Eni Plenitude"
+    },
+    {
+      "surtitre": "Porte 3 · La domotique",
+      "titre": "Le thermostat connecté",
+      "texte": "Pour mieux piloter son chauffage, nous présentons le thermostat connecté de Tiko.",
+      "logo": "client-tiko",
+      "alt": "Tiko"
+    },
+    {
+      "surtitre": "Porte 4 · Le caritatif",
+      "titre": "Care by Stratygo",
+      "texte": "Notre savoir-faire au service d'associations à but non lucratif, pour collecter des dons, comme pour l'association Valentin Haüy.",
+      "logo": "client-valentin-hauy",
+      "alt": "Association Valentin Haüy"
+    }
+  ],
+  "accueil_tournee_chiffres": [
+    {
+      "nombre": "380",
+      "libelle": "vendeurs"
+    },
+    {
+      "nombre": "13",
+      "libelle": "agences"
+    },
+    {
+      "nombre": "76",
+      "libelle": "arrondissements"
+    },
+    {
+      "nombre": "83 000",
+      "libelle": "ventes par an"
+    }
+  ],
+  "accueil_pourquoi_items": [
+    {
+      "titre": "Salaire",
+      "texte": "Un salaire attractif, et des commissions non plafonnées.",
+      "effet": "sans-plafond"
+    },
+    {
+      "titre": "Challenges",
+      "texte": "Des challenges et des bonus, toute l'année, en équipe.",
+      "effet": "podium"
+    },
+    {
+      "titre": "CDI",
+      "texte": "Un CDI pour chaque vendeur.",
+      "effet": "signature"
+    },
+    {
+      "titre": "Carrière",
+      "texte": "Une évolution possible vers manager, puis directeur d'agence.",
+      "effet": "escalier"
+    }
+  ],
+  "postes": [
+    {
+      "id": "commercial",
+      "titre": "Commercial",
+      "accroche": "Au cœur du terrain",
+      "resume": "Vous rencontrez les particuliers pour de grandes marques, avec des objectifs clairs.",
+      "missions": [
+        "Démarcher les particuliers pour le compte de grands comptes clients",
+        "Respecter l'image de Stratygo et de ses partenaires",
+        "Atteindre des objectifs quantitatifs et qualitatifs",
+        "Aider à l'intégration des nouveaux commerciaux"
+      ]
+    },
+    {
+      "id": "manager",
+      "titre": "Manager",
+      "accroche": "Accompagner votre équipe",
+      "resume": "Vous recrutez, formez et animez une équipe de 4 à 8 commerciaux.",
+      "missions": [
+        "Recruter, former et animer une équipe de 4 à 8 commerciaux",
+        "Respecter l'image de l'entreprise",
+        "Atteindre les objectifs fixés par la direction",
+        "Veiller à la complétude administrative des contrats de l'équipe",
+        "Gérer le secteur de prospection"
+      ]
+    },
+    {
+      "id": "adv",
+      "titre": "ADV",
+      "accroche": "Au cœur des ventes",
+      "resume": "Vous veillez à la qualité des ventes et au suivi des dossiers.",
+      "missions": [
+        "Veiller à la qualité des ventes",
+        "Assurer le back office des commerciaux",
+        "Suivre les ventes",
+        "Contrôle qualité et suivi des dossiers"
+      ]
+    }
+  ],
+  "rejoindre_carriere": [
+    {
+      "titre": "Commercial",
+      "texte": "Sur le terrain, en équipe."
+    },
+    {
+      "titre": "Manager",
+      "texte": "Une équipe de 4 à 8 commerciaux."
+    },
+    {
+      "titre": "Directeur d'agence",
+      "texte": "La marche suivante du plan de carrière."
+    }
+  ],
+  "rejoindre_candidature_etapes": [
+    "Le poste",
+    "Vos disponibilités",
+    "Vos coordonnées"
+  ],
+  "rejoindre_faq": [
+    {
+      "q": "Quel contrat ?",
+      "r": "Un CDI, pour chaque vendeur."
+    },
+    {
+      "q": "Comment suis-je payé ?",
+      "r": "Un salaire attractif, des commissions non plafonnées, et des bonus lors des challenges."
+    },
+    {
+      "q": "Comment se passe une journée ?",
+      "r": "Un brief et un café à l'agence, puis la tournée avec l'équipe et le manager."
+    },
+    {
+      "q": "Puis-je évoluer ?",
+      "r": "Oui : vers manager, puis directeur d'agence."
+    },
+    {
+      "q": "Où travaille-t-on ?",
+      "r": "Stratygo compte 13 agences ; nos bureaux sont à Villeneuve-d'Ascq."
+    }
+  ],
+  "metiers_liste": [
+    {
+      "id": "telecoms",
+      "titre": "Les télécoms",
+      "sous": "La fibre, avec Free",
+      "texte": "La fibre, porte après porte : nous présentons les offres de Free aux particuliers, avec l'accréditation de l'opérateur.",
+      "image": "grok/metiers-telecoms",
+      "alt": "Fibres optiques qui s'allument dans l'obscurité",
+      "logo": "client-free",
+      "logoAlt": "Free"
+    },
+    {
+      "id": "energie",
+      "titre": "L'énergie",
+      "sous": "Gaz et électricité, avec Eni Plenitude",
+      "texte": "Abonnements de gaz et d'électricité, énergies renouvelables : nous présentons les offres d'Eni Plenitude.",
+      "image": "grok/metiers-energie",
+      "alt": "Une ampoule à filament allumée au-dessus d'une table",
+      "logo": "client-plenitude",
+      "logoAlt": "Eni Plenitude"
+    },
+    {
+      "id": "domotique",
+      "titre": "La domotique",
+      "sous": "Le thermostat connecté, avec Tiko",
+      "texte": "Pour mieux piloter son chauffage : nous présentons le thermostat connecté de Tiko.",
+      "image": "grok/metiers-domotique",
+      "alt": "Un radiateur sous une fenêtre, dans un salon chaud le soir",
+      "logo": "client-tiko",
+      "logoAlt": "Tiko"
+    },
+    {
+      "id": "caritatif",
+      "titre": "Le caritatif",
+      "sous": "Care by Stratygo",
+      "texte": "Notre savoir-faire en porte-à-porte au service d'associations à but non lucratif, pour collecter des dons.",
+      "image": "grok/metiers-caritatif",
+      "alt": "Une porte entrouverte d'où sort une lumière chaude",
+      "logo": "client-valentin-hauy",
+      "logoAlt": "Association Valentin Haüy"
+    }
+  ],
+  "metiers_methode": [
+    {
+      "titre": "Recruter",
+      "texte": "Nos managers recrutent leurs équipes, de 4 à 8 commerciaux."
+    },
+    {
+      "titre": "Former",
+      "texte": "Ils les forment et les accompagnent sur le terrain ; les anciens aident les nouveaux à s'intégrer."
+    },
+    {
+      "titre": "Rencontrer",
+      "texte": "Les commerciaux rencontrent les particuliers, dans le respect de l'image de nos partenaires."
+    },
+    {
+      "titre": "Contrôler",
+      "texte": "L'administration des ventes vérifie la qualité de chaque vente."
+    },
+    {
+      "titre": "Suivre",
+      "texte": "Elle assure le back office des commerciaux et le suivi des dossiers."
+    }
+  ],
+  "metiers_accreditations": [
+    {
+      "titre": "Accréditation Free"
+    },
+    {
+      "titre": "Accréditation caritative"
+    }
+  ],
+  "vie_journee": [
+    {
+      "titre": "Le brief",
+      "texte": "L'équipe se retrouve à l'agence avec son manager."
+    },
+    {
+      "titre": "Le café",
+      "texte": "On le partage avant de partir."
+    },
+    {
+      "titre": "La tournée",
+      "texte": "Une balade enrichissante, en équipe, avec le manager."
+    },
+    {
+      "titre": "L'entraide",
+      "texte": "Les commerciaux aident les nouveaux à trouver leurs marques."
+    }
+  ],
+  "vie_challenges": [
+    "Stratygo Mobile 2.0",
+    "Stratygo Game",
+    "La casa de Stratygo",
+    "Top Gun · phase 1",
+    "Top Gun · phase 2",
+    "Santa Stratygo",
+    "Challenge de Noël",
+    "Les Loups de Stratygo",
+    "Serial Killer"
+  ]
+}

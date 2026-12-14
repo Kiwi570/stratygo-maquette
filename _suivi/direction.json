@@ -1,0 +1,13 @@
+{
+  "client": "Stratygo",
+  "nom": "A · La tournée",
+  "ambiance": "energetic, warm and honest",
+  "palette": "pale sky grey, red brick, anthracite and a touch of signal red",
+  "lumiere": "low late-afternoon sun, warm and clear",
+  "matieres": "red brick, painted wooden front doors, cotton polo shirts, damp pavement",
+  "saison": "an early autumn afternoon",
+  "lieu": "an ordinary residential street of red-brick terraced houses",
+  "sujet": "a door-to-door salesperson at work",
+  "lieux_reels": ["Villeneuve d'Ascq", "Villeneuve-d'Ascq", "Lille", "Hellemmes", "Mons-en-Barœul", "Forest-sur-Marque", "Roubaix", "Wattrelos", "Berlin", "Paris"],
+  "lieu_du_client": []
+}

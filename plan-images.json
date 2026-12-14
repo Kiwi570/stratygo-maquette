@@ -1,0 +1,189 @@
+[
+  {
+    "source": "recu/logo-sombre.png",
+    "nom": "logo",
+    "role": "logo",
+    "alt": "Stratygo, accélérateur de ventes"
+  },
+  {
+    "source": "recu/logo-sombre-4.png",
+    "nom": "client-free",
+    "role": "logo-client",
+    "alt": "Free"
+  },
+  {
+    "source": "recu/logo-sombre-2.png",
+    "nom": "client-plenitude",
+    "role": "logo-client",
+    "alt": "Eni Plenitude"
+  },
+  {
+    "source": "recu/logo-sombre-5.png",
+    "nom": "client-tiko",
+    "role": "logo-client",
+    "alt": "Tiko"
+  },
+  {
+    "source": "recu/logo-sombre-6.png",
+    "nom": "client-valentin-hauy",
+    "role": "logo-client",
+    "alt": "Association Valentin Haüy"
+  },
+  {
+    "source": "recu/contactez-nous-2.png",
+    "nom": "membre-cncef",
+    "role": "logo-client",
+    "alt": "CNCEF"
+  },
+  {
+    "source": "recu/contactez-nous-3.png",
+    "nom": "membre-orias",
+    "role": "logo-client",
+    "alt": "ORIAS"
+  },
+  {
+    "source": "recu/equipe.jpg",
+    "nom": "equipe",
+    "role": "carte-service",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "beaute": 4,
+    "alt": "Six membres de l'équipe Stratygo en polo, devant le fond étoilé de la marque",
+    "cadrage": [
+      51,
+      30
+    ]
+  },
+  {
+    "source": "recu/equipe-2.jpg",
+    "nom": "vehicule",
+    "role": "carte-service",
+    "ratio": "3:2",
+    "beaute": 3,
+    "alt": "Véhicule Stratygo floqué « Et si vous rejoigniez notre équipe ? »",
+    "cadrage": [
+      52,
+      60
+    ]
+  },
+  {
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "source_mobile": "recu/grok/accueil-ouverture-mobile.jpg",
+    "nom": "grok/accueil-ouverture",
+    "role": "ouverture",
+    "mobile": true,
+    "zone_texte": "gauche",
+    "page": "accueil",
+    "emplacement": "Accueil · ouverture plein cadre, titre à gauche",
+    "priorite": "Indispensable",
+    "alt": "Un commercial de dos, tablette sous le bras, sonne à la porte d'une maison de briques",
+    "consigne_scene": "A door-to-door salesperson seen from behind and slightly to the side, wearing a plain brown polo shirt with no logo, a closed tablet tucked under one arm, standing on the doorstep of a red-brick terraced house and reaching towards the doorbell of a dark painted wooden front door, the right half of the frame; the left half is a calm stretch of soft-focus brick street and pale sky for a headline; low warm late-afternoon sun raking across the bricks, no face visible, no text, no house number.",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/metiers-ouverture.jpg",
+    "source_mobile": "recu/grok/metiers-ouverture-mobile.jpg",
+    "nom": "grok/metiers-ouverture",
+    "role": "ouverture",
+    "mobile": true,
+    "zone_texte": "bas",
+    "page": "metiers",
+    "emplacement": "Nos métiers · bandeau sous le grand chiffre",
+    "priorite": "Indispensable",
+    "alt": "Une rue de maisons de briques au crépuscule, fenêtres allumées",
+    "consigne_scene": "A quiet ordinary residential street of red-brick terraced houses at blue dusk, a long row of front doors, several windows glowing warm yellow, damp pavement softly reflecting the light, a calm pale-blue sky above, nobody, no cars, no readable signs or house numbers, wide and orderly composition, the lower third calm and dark for text.",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/vie-ouverture.jpg",
+    "source_mobile": "recu/grok/vie-ouverture-mobile.jpg",
+    "nom": "grok/vie-ouverture",
+    "role": "ouverture",
+    "mobile": true,
+    "zone_texte": "haut",
+    "page": "vie-chez-stratygo",
+    "emplacement": "La vie chez Stratygo · bandeau sous le grand titre",
+    "priorite": "Indispensable",
+    "alt": "Le brief du matin : gobelets de café et carnets sur une grande table",
+    "consigne_scene": "Overhead view of a large pale wooden table during a morning team briefing: six paper coffee cups with steam, a few open notebooks with blank pages, two closed tablets, a few forearms in brown polo sleeves resting on the table at the edges of the frame, no faces, no writing, soft morning light from a window, warm and lively, the top third of the frame calm and uncluttered.",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/vie-tournee.jpg",
+    "nom": "grok/vie-tournee",
+    "role": "carte-service",
+    "zone_texte": null,
+    "page": "vie-chez-stratygo",
+    "emplacement": "La vie chez Stratygo · la tournée avec le manager",
+    "priorite": "Conseillée",
+    "alt": "Deux commerciaux de dos marchent dans une rue de briques",
+    "consigne_scene": "Two salespeople seen from behind walking side by side along the pavement of a red-brick residential street, both in plain brown polo shirts with no logo, one carrying a closed tablet, the other gesturing ahead towards the next front door, relaxed and confident pace, low warm afternoon sun, long soft shadows, no faces, no readable signs.",
+    "beaute": 5,
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ]
+  },
+  {
+    "source": "recu/grok/metiers-telecoms.jpg",
+    "nom": "grok/metiers-telecoms",
+    "role": "carte-service",
+    "page": "metiers",
+    "emplacement": "Nos métiers · les télécoms",
+    "priorite": "Indispensable",
+    "alt": "Fibres optiques qui s'allument dans l'obscurité",
+    "consigne_scene": "Extreme close-up of a bundle of thin optical fibres glowing softly at their tips in warm white and a touch of red, strands entering from the left and converging, soft round bokeh in a dark anthracite background, no device, no logo, no text.",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/metiers-energie.jpg",
+    "nom": "grok/metiers-energie",
+    "role": "carte-service",
+    "page": "metiers",
+    "emplacement": "Nos métiers · l'énergie",
+    "priorite": "Indispensable",
+    "alt": "Une ampoule à filament allumée au-dessus d'une table de cuisine",
+    "consigne_scene": "A single warm filament light bulb glowing above a plain wooden kitchen table at dusk, a window with soft blue evening light behind, calm domestic atmosphere, no person, no appliance brand, no text.",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/metiers-domotique.jpg",
+    "nom": "grok/metiers-domotique",
+    "role": "carte-service",
+    "page": "metiers",
+    "emplacement": "Nos métiers · la domotique",
+    "priorite": "Indispensable",
+    "alt": "Un radiateur sous une fenêtre, dans un salon chaud le soir",
+    "consigne_scene": "A cosy living-room corner in the evening: a white radiator under a window, a wool throw on an armchair, a warm lamp, condensation lightly on the glass and cold blue dusk outside, nobody, no device on the wall, no text.",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/metiers-caritatif.jpg",
+    "nom": "grok/metiers-caritatif",
+    "role": "carte-service",
+    "page": "metiers",
+    "emplacement": "Nos métiers · le caritatif (Care by Stratygo)",
+    "priorite": "Indispensable",
+    "alt": "Une porte entrouverte d'où sort une lumière chaude, au crépuscule",
+    "consigne_scene": "A front door of a red-brick house standing half open at dusk, warm golden light spilling out onto the doorstep and a simple doormat, a porch lamp glowing, welcoming and generous mood, nobody, no text, no house number.",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/page-404.jpg",
+    "nom": "grok/page-404",
+    "role": "404",
+    "zone_texte": "gauche",
+    "page": "404",
+    "emplacement": "Page 404 · image en tête",
+    "priorite": "Conseillée",
+    "alt": "Une porte close, un paillasson et une feuille morte",
+    "consigne_scene": "A closed dark-green painted wooden front door of a red-brick house, seen straight on from the pavement, a plain doormat with a single dry autumn leaf on it, soft overcast daylight, nobody answering, a gentle touch of humour, no text, no house number, calm space on the left.",
+    "beaute": 4
+  }
+]

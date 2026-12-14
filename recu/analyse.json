@@ -1,0 +1,3991 @@
+{
+  "dossier": "/Users/paul/Downloads/stratygo-recu",
+  "date": "2026-12-11T20:46:35.056Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "sddefault-2.webp",
+      "ecarter": "sddefault.jpg",
+      "type": "doublon",
+      "distance": 11,
+      "ressemblance": 1
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 1200,
+      "hauteur": 339,
+      "ratio": "3.54",
+      "ratio_valeur": 3.54,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 25487,
+      "transparence": true,
+      "sujet": {
+        "x": 8.8,
+        "y": 14.7,
+        "l": 35.3,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        26,
+        30
+      ],
+      "cadrage_css": "26% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 48.4,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "stratygo® · ACCÉLÉRATEUR · DE VENTES",
+        "blocs": 3,
+        "surface": 86.1,
+        "details": [
+          {
+            "texte": "stratygo®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ACCÉLÉRATEUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE VENTES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4a6b9591d9232b71",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "drapeau": "logo",
+      "largeur": 1382,
+      "hauteur": 1482,
+      "ratio": "0.93",
+      "ratio_valeur": 0.933,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 45687,
+      "transparence": true,
+      "sujet": {
+        "x": 24.8,
+        "y": 7.8,
+        "l": 74.6,
+        "h": 69.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        49
+      ],
+      "cadrage_css": "60% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0000000000000000",
+      "drapeaux": [
+        "logo",
+        "calme gauche/bas/haut/droite"
+      ]
+    },
+    {
+      "fichier": "logo-sombre-2.png",
+      "nom": "logo-sombre-2",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 1956,
+      "ratio": "1:1",
+      "ratio_valeur": 1.022,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 240869,
+      "transparence": true,
+      "sujet": {
+        "x": 26.7,
+        "y": 56.9,
+        "l": 19.1,
+        "h": 43.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        72
+      ],
+      "cadrage_css": "39% 72%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 42.4,
+        "bruit": 0.05,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "olenitude",
+        "blocs": 1,
+        "surface": 17.9,
+        "details": [
+          {
+            "texte": "olenitude",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6e66260f35754dd2",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre-3.png",
+      "nom": "logo-sombre-3",
+      "drapeau": "logo",
+      "largeur": 2000,
+      "hauteur": 485,
+      "ratio": "4.12",
+      "ratio_valeur": 4.124,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 120150,
+      "transparence": true,
+      "sujet": {
+        "x": 1.2,
+        "y": 16.4,
+        "l": 75.9,
+        "h": 71.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        43
+      ],
+      "cadrage_css": "39% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 50.2,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "stratygo® · THERMOSTAT · CONNECTÉ",
+        "blocs": 3,
+        "surface": 59.2,
+        "details": [
+          {
+            "texte": "stratygo®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "THERMOSTAT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONNECTÉ",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "d595ab8963d398db",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre-4.png",
+      "nom": "logo-sombre-4",
+      "drapeau": "logo",
+      "largeur": 640,
+      "hauteur": 267,
+      "ratio": "2.4",
+      "ratio_valeur": 2.397,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 29759,
+      "transparence": true,
+      "sujet": {
+        "x": 7.2,
+        "y": 8.8,
+        "l": 87,
+        "h": 66.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        43
+      ],
+      "cadrage_css": "54% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        }
+      ],
+      "qualite": {
+        "nettete": 42.9,
+        "bruit": 0.13,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b432545b4bedd0c1",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre-5.png",
+      "nom": "logo-sombre-5",
+      "drapeau": "logo",
+      "largeur": 512,
+      "hauteur": 251,
+      "ratio": "2:1",
+      "ratio_valeur": 2.04,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 22178,
+      "transparence": true,
+      "sujet": {
+        "x": 26,
+        "y": 33.2,
+        "l": 73,
+        "h": 64.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        61
+      ],
+      "cadrage_css": "57% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 44.3,
+        "bruit": 0.08,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "999addd58a8a9251",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre-6.png",
+      "nom": "logo-sombre-6",
+      "drapeau": "logo",
+      "largeur": 320,
+      "hauteur": 201,
+      "ratio": "16:10",
+      "ratio_valeur": 1.592,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 42289,
+      "transparence": true,
+      "sujet": {
+        "x": 29.5,
+        "y": 6.7,
+        "l": 61.4,
+        "h": 63.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        33
+      ],
+      "cadrage_css": "54% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 75.8,
+        "bruit": 0.43,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Valentin · HAüY · Avec les aveugles et les malvoyants · Agir pour l'autonomie",
+        "blocs": 4,
+        "surface": 68,
+        "details": [
+          {
+            "texte": "Valentin",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HAüY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Avec les aveugles et les malvoyants",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Agir pour l'autonomie",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3771591935d14d23",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-clair-2.png",
+      "nom": "logo-clair-2",
+      "drapeau": "logo",
+      "largeur": 1609,
+      "hauteur": 524,
+      "ratio": "3:1",
+      "ratio_valeur": 3.071,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 29867,
+      "transparence": true,
+      "sujet": {
+        "x": 13.2,
+        "y": 7.4,
+        "l": 54.4,
+        "h": 55.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        29
+      ],
+      "cadrage_css": "39% 29%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.87,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 17.4,
+        "bruit": 0.01,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "STRATYSO · AME",
+        "blocs": 2,
+        "surface": 74,
+        "details": [
+          {
+            "texte": "STRATYSO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AME",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0109490805050400",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme gauche/bas/haut"
+      ]
+    },
+    {
+      "fichier": "logo-clair-3.png",
+      "nom": "logo-clair-3",
+      "drapeau": "logo",
+      "largeur": 1081,
+      "hauteur": 333,
+      "ratio": "3.25",
+      "ratio_valeur": 3.246,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 33690,
+      "transparence": true,
+      "sujet": {
+        "x": 26.9,
+        "y": 0.8,
+        "l": 48.2,
+        "h": 91.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "haut",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "STRATYGO",
+        "blocs": 1,
+        "surface": 10.6,
+        "details": [
+          {
+            "texte": "STRATYGO",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "1404002123220c0c",
+      "drapeaux": [
+        "logo",
+        "texte du logo",
+        "calme gauche/droite/bas/haut"
+      ]
+    },
+    {
+      "fichier": "contactez-nous.png",
+      "nom": "contactez-nous",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1911395,
+      "transparence": true,
+      "sujet": {
+        "x": 8.8,
+        "y": 25,
+        "l": 47.1,
+        "h": 61.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        33,
+        58
+      ],
+      "cadrage_css": "33% 58%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 4.2,
+        "bruit": 0.12,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "REDITES",
+        "blocs": 1,
+        "surface": 22.3,
+        "details": [
+          {
+            "texte": "REDITES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0f3373164dc9130f",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "equipe.jpg",
+      "nom": "equipe",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 335600,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 1.1,
+        "l": 99.3,
+        "h": 98.9,
+        "source": "corps"
+      },
+      "visages": 6,
+      "cadrage": [
+        51,
+        28
+      ],
+      "cadrage_css": "51% 28%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.98
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.98
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.99
+        }
+      ],
+      "qualite": {
+        "nettete": 28.1,
+        "bruit": 0.84,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "H5101 · rat · ÉRATEUR · N TES",
+        "blocs": 4,
+        "surface": 1.2,
+        "details": [
+          {
+            "texte": "H5101",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "rat",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ÉRATEUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "N TES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "933675765636f7d7",
+      "drapeaux": [
+        "portrait",
+        "6 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo.jpg",
+      "nom": "force-vente-domicile-stratygo",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 264612,
+      "transparence": false,
+      "sujet": {
+        "x": 37.9,
+        "y": 4.8,
+        "l": 17.2,
+        "h": 93.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        46,
+        26
+      ],
+      "cadrage_css": "46% 26%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 17.5,
+        "bruit": 0.41,
+        "compression": 1.44,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "48084d4e4e4ecc4c",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "equipe-2.jpg",
+      "nom": "equipe-2",
+      "drapeau": "portrait",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 436137,
+      "transparence": false,
+      "sujet": {
+        "x": 6.9,
+        "y": 23.8,
+        "l": 93.1,
+        "h": 70.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        58
+      ],
+      "cadrage_css": "52% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 49.7,
+        "bruit": 1.01,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ET SI VOUS REJOIGNIEZ · VOTRE ÉQUIPE ? · RECRUTEMENT DE COMMERCIAUX · www.stratygo.fr · • N°Cristal 09 54 45 77 85 · APPEL NON SURTAXE · S' stratygo®",
+        "blocs": 7,
+        "surface": 7.4,
+        "details": [
+          {
+            "texte": "ET SI VOUS REJOIGNIEZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VOTRE ÉQUIPE ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RECRUTEMENT DE COMMERCIAUX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.stratygo.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "• N°Cristal 09 54 45 77 85",
+            "niveau": "document"
+          },
+          {
+            "texte": "APPEL NON SURTAXE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "S' stratygo®",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "83c0b5b8cabc615f",
+      "drapeaux": [
+        "portrait",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "equipe-3.jpg",
+      "nom": "equipe-3",
+      "drapeau": "portrait",
+      "largeur": 1080,
+      "hauteur": 1440,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 246062,
+      "transparence": false,
+      "sujet": {
+        "x": 7.5,
+        "y": 6.7,
+        "l": 92.5,
+        "h": 66.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        43
+      ],
+      "cadrage_css": "49% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 34.1,
+        "bruit": 0.59,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "ET SI VOUS REJOIGNIEZ · VOTRE ÉQUIPE ? · • RECRUTEMENT DE COMMERCIAUX • · www.stratygo.fr · N°Cristal · 09 54 45 77 85 · APPEL NON SURTAX · straty",
+        "blocs": 8,
+        "surface": 18.6,
+        "details": [
+          {
+            "texte": "ET SI VOUS REJOIGNIEZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "VOTRE ÉQUIPE ?",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• RECRUTEMENT DE COMMERCIAUX •",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "www.stratygo.fr",
+            "niveau": "marque"
+          },
+          {
+            "texte": "N°Cristal",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "09 54 45 77 85",
+            "niveau": "document"
+          },
+          {
+            "texte": "APPEL NON SURTAX",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "straty",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "965fcc848087ffff",
+      "drapeaux": [
+        "portrait",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "contactez-nous-2.png",
+      "nom": "contactez-nous-2",
+      "drapeau": "autre",
+      "largeur": 1080,
+      "hauteur": 1080,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 48975,
+      "transparence": true,
+      "sujet": {
+        "x": 33.2,
+        "y": 45.3,
+        "l": 38.9,
+        "h": 13.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        }
+      ],
+      "qualite": {
+        "nettete": 21.3,
+        "bruit": 0.01,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0000404001400000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut/bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "drapeau": "autre",
+      "largeur": 430,
+      "hauteur": 1670,
+      "ratio": "0.26",
+      "ratio_valeur": 0.257,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 104139,
+      "transparence": true,
+      "sujet": {
+        "x": 5.9,
+        "y": 4.4,
+        "l": 69.1,
+        "h": 63.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        34
+      ],
+      "cadrage_css": "37% 34%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.77,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d7555552d0d0d0d0",
+      "drapeaux": [
+        "autre",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "equipe-4.png",
+      "nom": "equipe-4",
+      "drapeau": "portrait",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 16274,
+      "transparence": true,
+      "sujet": {
+        "x": 20.3,
+        "y": 5,
+        "l": 57.7,
+        "h": 53.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        39
+      ],
+      "cadrage_css": "54% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.83,
+          "ton": "clair",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 0,
+        "bruit": 0,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large",
+          "floue"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0000000000000000",
+      "drapeaux": [
+        "portrait",
+        "petite",
+        "floue",
+        "calme bas/droite/gauche/haut"
+      ]
+    },
+    {
+      "fichier": "metiers.png",
+      "nom": "metiers",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 20533,
+      "transparence": true,
+      "sujet": {
+        "x": 2.5,
+        "y": 9.4,
+        "l": 84.8,
+        "h": 77,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        48
+      ],
+      "cadrage_css": "47% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 44.4,
+        "bruit": 0.08,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4d69aaacaa694d0c",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "metiers-2.png",
+      "nom": "metiers-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 12607,
+      "transparence": true,
+      "sujet": {
+        "x": 33.8,
+        "y": 25,
+        "l": 27.9,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        44
+      ],
+      "cadrage_css": "48% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 52.7,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "968eccb255139696",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "metiers-3.png",
+      "nom": "metiers-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 13220,
+      "transparence": true,
+      "sujet": {
+        "x": 39.7,
+        "y": 27.9,
+        "l": 20.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        42
+      ],
+      "cadrage_css": "50% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 60.9,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4d052f4d4d0b154d",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-2.webp",
+      "nom": "force-vente-domicile-stratygo-2",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 23188,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 4.4,
+        "l": 60.3,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        30
+      ],
+      "cadrage_css": "40% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 62.2,
+        "bruit": 0.55,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "aV. de Canter · Parc · OSTE · Rue du 8 Mai 1945",
+        "blocs": 4,
+        "surface": 10.7,
+        "details": [
+          {
+            "texte": "aV. de Canter",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Parc",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "OSTE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du 8 Mai 1945",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "ce75584958898b08",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-3.webp",
+      "nom": "force-vente-domicile-stratygo-3",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 23880,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 17.6,
+        "l": 26.5,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        41
+      ],
+      "cadrage_css": "55% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 38.7,
+        "bruit": 0.73,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Coty · Rue Voltaire · HELLEMMES-LILLE · Rue Chanzy · CENTRE",
+        "blocs": 5,
+        "surface": 9.6,
+        "details": [
+          {
+            "texte": "Coty",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Voltaire",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "HELLEMMES-LILLE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Chanzy",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CENTRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "265958010aa4ae4a",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas/droite/haut"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-4.webp",
+      "nom": "force-vente-domicile-stratygo-4",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 16230,
+      "transparence": false,
+      "sujet": {
+        "x": 20.9,
+        "y": 28,
+        "l": 53.9,
+        "h": 58.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        51
+      ],
+      "cadrage_css": "42% 51%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 49.4,
+        "bruit": 0.42,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "est-sur-Marque · Rue de Tressin",
+        "blocs": 2,
+        "surface": 7.9,
+        "details": [
+          {
+            "texte": "est-sur-Marque",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Tressin",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c4742b4563a9ca41",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-5.webp",
+      "nom": "force-vente-domicile-stratygo-5",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 18816,
+      "transparence": false,
+      "sujet": {
+        "x": 32.6,
+        "y": 29.7,
+        "l": 48.7,
+        "h": 34.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        44
+      ],
+      "cadrage_css": "50% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 55.2,
+        "bruit": 0.47,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LES MARCHENELLES",
+        "blocs": 1,
+        "surface": 2.7,
+        "details": [
+          {
+            "texte": "LES MARCHENELLES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "5466569666d3c345",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-6.webp",
+      "nom": "force-vente-domicile-stratygo-6",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20576,
+      "transparence": false,
+      "sujet": {
+        "x": 29.9,
+        "y": 33.3,
+        "l": 36.3,
+        "h": 34.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        48
+      ],
+      "cadrage_css": "41% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.77,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 59.5,
+        "bruit": 0.53,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LACE · AV. Henri Delecroix",
+        "blocs": 2,
+        "surface": 11.9,
+        "details": [
+          {
+            "texte": "LACE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AV. Henri Delecroix",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6c24341723110826",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme droite/haut"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-7.webp",
+      "nom": "force-vente-domicile-stratygo-7",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 15128,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 29.4,
+        "l": 22.1,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        42
+      ],
+      "cadrage_css": "49% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 43.7,
+        "bruit": 0.35,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "da83e770d86bf6a8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-8.webp",
+      "nom": "force-vente-domicile-stratygo-8",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 26294,
+      "transparence": false,
+      "sujet": {
+        "x": 29.4,
+        "y": 11.8,
+        "l": 61.8,
+        "h": 61.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        43
+      ],
+      "cadrage_css": "60% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 55.8,
+        "bruit": 0.8,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue de Belle Vue · Rue Gutenber · Rue de Lanno",
+        "blocs": 3,
+        "surface": 9.9,
+        "details": [
+          {
+            "texte": "Rue de Belle Vue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue Gutenber",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Lanno",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "464f2e37a8a0944e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/gauche"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-9.webp",
+      "nom": "force-vente-domicile-stratygo-9",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 27024,
+      "transparence": false,
+      "sujet": {
+        "x": 39.6,
+        "y": 37.2,
+        "l": 30.7,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        51
+      ],
+      "cadrage_css": "54% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.7,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 75.5,
+        "bruit": 0.76,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "Rue · du Ballon · Rue du Faubourg de Roubaix · Rue · du Buisson · ST MAURICE · - PELLEVOISIN",
+        "blocs": 7,
+        "surface": 26,
+        "details": [
+          {
+            "texte": "Rue",
+            "niveau": "marque"
+          },
+          {
+            "texte": "du Ballon",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue du Faubourg de Roubaix",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue",
+            "niveau": "marque"
+          },
+          {
+            "texte": "du Buisson",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ST MAURICE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "- PELLEVOISIN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2a52d2a465716286",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme haut/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-10.webp",
+      "nom": "force-vente-domicile-stratygo-10",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 24894,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 30.9,
+        "l": 39.7,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        52
+      ],
+      "cadrage_css": "38% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 51.6,
+        "bruit": 0.74,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue · de la cimaise · Rue d'Hem",
+        "blocs": 3,
+        "surface": 6.3,
+        "details": [
+          {
+            "texte": "Rue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de la cimaise",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue d'Hem",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4bba36514a4ac7d7",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-11.webp",
+      "nom": "force-vente-domicile-stratygo-11",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 29164,
+      "transparence": false,
+      "sujet": {
+        "x": 10.3,
+        "y": 13.2,
+        "l": 64.7,
+        "h": 48.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        43
+      ],
+      "cadrage_css": "48% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 72.6,
+        "bruit": 0.8,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Rue · Jules Guesde · Bd de l'Ouest · Rue de Fives · AV. de la Châtellenie · PONT-DE-BOIS",
+        "blocs": 6,
+        "surface": 20.3,
+        "details": [
+          {
+            "texte": "Rue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Jules Guesde",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd de l'Ouest",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue de Fives",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AV. de la Châtellenie",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PONT-DE-BOIS",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c9163f39c9c9c973",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-12.webp",
+      "nom": "force-vente-domicile-stratygo-12",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 23914,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 14.7,
+        "l": 82.4,
+        "h": 42.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        35
+      ],
+      "cadrage_css": "52% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 49.1,
+        "bruit": 0.69,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "le Jean Jaures · Bd de l'Ouest · Rue · du Podium",
+        "blocs": 4,
+        "surface": 14.3,
+        "details": [
+          {
+            "texte": "le Jean Jaures",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Bd de l'Ouest",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Rue",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "du Podium",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "bdbc46caab4106cb",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-13.webp",
+      "nom": "force-vente-domicile-stratygo-13",
+      "drapeau": "autre",
+      "largeur": 512,
+      "hauteur": 512,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 20740,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 7.4,
+        "l": 30.9,
+        "h": 75,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        50
+      ],
+      "cadrage_css": "54% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 40.3,
+        "bruit": 0.56,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "512 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Av. du Barœul · Mons-en-Barœul · Av. René · les Ferry",
+        "blocs": 4,
+        "surface": 11.1,
+        "details": [
+          {
+            "texte": "Av. du Barœul",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Mons-en-Barœul",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Av. René",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "les Ferry",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3031d9548230692c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/haut/droite/bas"
+      ]
+    },
+    {
+      "fichier": "contactez-nous-3.png",
+      "nom": "contactez-nous-3",
+      "drapeau": "autre",
+      "largeur": 400,
+      "hauteur": 300,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 13896,
+      "transparence": true,
+      "sujet": {
+        "x": 21.4,
+        "y": 46.2,
+        "l": 48,
+        "h": 19.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        53
+      ],
+      "cadrage_css": "40% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 32.5,
+        "bruit": 0.05,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "400 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "\"'Orias lill",
+        "blocs": 1,
+        "surface": 16.6,
+        "details": [
+          {
+            "texte": "\"'Orias lill",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "000000000d040000",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme haut/bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2.png",
+      "nom": "challenge-stratygo-mobile-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 2000,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 89427,
+      "transparence": true,
+      "sujet": {
+        "x": 0.9,
+        "y": 28.4,
+        "l": 91.2,
+        "h": 28.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        41
+      ],
+      "cadrage_css": "41% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.94,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.89,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "droite",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 0.3,
+        "bruit": 0,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "floue"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "STRATYGO · MOBILE 2.0",
+        "blocs": 2,
+        "surface": 17,
+        "details": [
+          {
+            "texte": "STRATYGO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "MOBILE 2.0",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0001008141000100",
+      "drapeaux": [
+        "autre",
+        "floue",
+        "filigrane ou marque",
+        "calme bas/haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "stratygo-game.png",
+      "nom": "stratygo-game",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 255,
+      "ratio": "7.84",
+      "ratio_valeur": 7.843,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 58252,
+      "transparence": true,
+      "sujet": {
+        "x": 38.6,
+        "y": 2.2,
+        "l": 43.5,
+        "h": 97.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        42
+      ],
+      "cadrage_css": "62% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "clair",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 24.9,
+        "bruit": 0.02,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "LA CASA DE STRATYGO",
+        "blocs": 1,
+        "surface": 93.1,
+        "details": [
+          {
+            "texte": "LA CASA DE STRATYGO",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "4a4a4a4a4a4a4a4a",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque",
+        "calme gauche/droite"
+      ]
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-2.jpg",
+      "nom": "challenge-stratygo-mobile-2-2",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 30415,
+      "transparence": false,
+      "sujet": {
+        "x": 46.2,
+        "y": 37.4,
+        "l": 23,
+        "h": 25.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        46
+      ],
+      "cadrage_css": "54% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 1,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.79,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 35.8,
+        "bruit": 0.06,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "STRATYSO · AMC",
+        "blocs": 2,
+        "surface": 7.4,
+        "details": [
+          {
+            "texte": "STRATYSO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "AMC",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2000606979100800",
+      "drapeaux": [
+        "autre",
+        "texte décoratif",
+        "calme haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-3.jpg",
+      "nom": "challenge-stratygo-mobile-2-3",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 72024,
+      "transparence": false,
+      "sujet": {
+        "x": 5.7,
+        "y": 27.1,
+        "l": 89.1,
+        "h": 49.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        54
+      ],
+      "cadrage_css": "49% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        }
+      ],
+      "qualite": {
+        "nettete": 24.7,
+        "bruit": 0.26,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "\"LACASA EE STRATYGO · stratygo®",
+        "blocs": 2,
+        "surface": 12.7,
+        "details": [
+          {
+            "texte": "\"LACASA EE STRATYGO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "stratygo®",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "8008a080c0e84a03",
+      "drapeaux": [
+        "autre",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-4.jpg",
+      "nom": "challenge-stratygo-mobile-2-4",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 39754,
+      "transparence": false,
+      "sujet": {
+        "x": 29.1,
+        "y": 23,
+        "l": 42.7,
+        "h": 49.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        51
+      ],
+      "cadrage_css": "48% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.67,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 19.4,
+        "bruit": 0.11,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Serez Vous · Prêts?",
+        "blocs": 2,
+        "surface": 15.7,
+        "details": [
+          {
+            "texte": "Serez Vous",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Prêts?",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "402c96169e8e6010",
+      "drapeaux": [
+        "autre",
+        "texte décoratif",
+        "calme droite/bas"
+      ]
+    },
+    {
+      "fichier": "challenge-top-gun.png",
+      "nom": "challenge-top-gun",
+      "drapeau": "autre",
+      "largeur": 733,
+      "hauteur": 804,
+      "ratio": "0.91",
+      "ratio_valeur": 0.912,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 664393,
+      "transparence": true,
+      "sujet": {
+        "x": 21.5,
+        "y": 0,
+        "l": 46.2,
+        "h": 55.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        45,
+        22
+      ],
+      "cadrage_css": "45% 22%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 25.9,
+        "bruit": 0.93,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "733 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8c8f036173171617",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "loups-stratygo.png",
+      "nom": "loups-stratygo",
+      "drapeau": "autre",
+      "largeur": 1476,
+      "hauteur": 336,
+      "ratio": "4.39",
+      "ratio_valeur": 4.393,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 167224,
+      "transparence": true,
+      "sujet": {
+        "x": 0.6,
+        "y": 13.7,
+        "l": 82.3,
+        "h": 72.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        33,
+        45
+      ],
+      "cadrage_css": "33% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.02,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 38.2,
+        "bruit": 0.54,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "SERIALKILER",
+        "blocs": 1,
+        "surface": 78.4,
+        "details": [
+          {
+            "texte": "SERIALKILER",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a474b475d3511596",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "challenge-noel.jpg",
+      "nom": "challenge-noel",
+      "drapeau": "autre",
+      "largeur": 799,
+      "hauteur": 534,
+      "ratio": "3:2",
+      "ratio_valeur": 1.496,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 53228,
+      "transparence": false,
+      "sujet": {
+        "x": 43.9,
+        "y": 8.8,
+        "l": 13.2,
+        "h": 26.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        51,
+        20
+      ],
+      "cadrage_css": "51% 20%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 56.2,
+        "bruit": 0.22,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "799 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "LES LOUPS · de Stratygo",
+        "blocs": 2,
+        "surface": 5.6,
+        "details": [
+          {
+            "texte": "LES LOUPS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de Stratygo",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "0a6d0f0f4d96860e",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "filigrane ou marque",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-5.png",
+      "nom": "challenge-stratygo-mobile-2-5",
+      "drapeau": "autre",
+      "largeur": 1046,
+      "hauteur": 354,
+      "ratio": "3:1",
+      "ratio_valeur": 2.955,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 57753,
+      "transparence": true,
+      "sujet": {
+        "x": 24,
+        "y": 25.2,
+        "l": 58.1,
+        "h": 29.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        38
+      ],
+      "cadrage_css": "46% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 57.2,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1046 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "SANTA STRATYGO",
+        "blocs": 1,
+        "surface": 6.6,
+        "details": [
+          {
+            "texte": "SANTA STRATYGO",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "c0234b690b2b03c0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-6.png",
+      "nom": "challenge-stratygo-mobile-2-6",
+      "drapeau": "autre",
+      "largeur": 1081,
+      "hauteur": 333,
+      "ratio": "3.25",
+      "ratio_valeur": 3.246,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 33753,
+      "transparence": true,
+      "sujet": {
+        "x": 32.4,
+        "y": 14.7,
+        "l": 42.6,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        29
+      ],
+      "cadrage_css": "53% 29%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 65.2,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1081 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "715353370b164e4d",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sddefault.jpg",
+      "nom": "sddefault",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 480,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 34285,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 97.7,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        29,
+        43
+      ],
+      "cadrage_css": "29% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.98
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.98
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 13.5,
+        "bruit": 0.42,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "6c6c9a6171cd9b53",
+      "doublon_de": {
+        "fichier": "sddefault-2.webp",
+        "type": "doublon",
+        "distance": 11,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite",
+        "doublon de sddefault-2.webp"
+      ]
+    },
+    {
+      "fichier": "sddefault-2.webp",
+      "nom": "sddefault-2",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 480,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "webp",
+      "poids": 17548,
+      "transparence": false,
+      "sujet": {
+        "x": 28.2,
+        "y": 0,
+        "l": 43.3,
+        "h": 61.8,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        32
+      ],
+      "cadrage_css": "50% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 14.5,
+        "bruit": 0.45,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "006caa6131cd9b00",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-7.jpg",
+      "nom": "challenge-stratygo-mobile-2-7",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 360,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 14239,
+      "transparence": false,
+      "sujet": {
+        "x": 24.1,
+        "y": 38.9,
+        "l": 41.7,
+        "h": 23.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        48
+      ],
+      "cadrage_css": "44% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.97,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.81,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 92.1,
+        "bruit": 0.16,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "stratygo® · ACCÉLÉRATEUR · DE VENTES",
+        "blocs": 3,
+        "surface": 8.7,
+        "details": [
+          {
+            "texte": "stratygo®",
+            "niveau": "marque"
+          },
+          {
+            "texte": "ACCÉLÉRATEUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE VENTES",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0212266960061001",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "filigrane ou marque",
+        "calme haut/bas/droite/gauche"
+      ]
+    },
+    {
+      "fichier": "recrutement.jpg",
+      "nom": "recrutement",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 176618,
+      "transparence": false,
+      "sujet": {
+        "x": 18.1,
+        "y": 1.4,
+        "l": 35.4,
+        "h": 67,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        36,
+        37
+      ],
+      "cadrage_css": "36% 37%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.79,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 21.3,
+        "bruit": 0.46,
+        "compression": 1.46,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "atygo®",
+        "blocs": 1,
+        "surface": 20.9,
+        "details": [
+          {
+            "texte": "atygo®",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "706d4acadc5cde9c",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "filigrane ou marque",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "phases-challenge-stratygo.png",
+      "nom": "phases-challenge-stratygo",
+      "drapeau": "autre",
+      "largeur": 886,
+      "hauteur": 1329,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 1983749,
+      "transparence": true,
+      "sujet": {
+        "x": 30.2,
+        "y": 22,
+        "l": 69.8,
+        "h": 61,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        68,
+        50
+      ],
+      "cadrage_css": "68% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 46.6,
+        "bruit": 2.29,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "UN CHALLENGE DE STRATYGO · LES LOUPS · DE STRATYGO",
+        "blocs": 3,
+        "surface": 10.2,
+        "details": [
+          {
+            "texte": "UN CHALLENGE DE STRATYGO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LES LOUPS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE STRATYGO",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "a6a6b2b416bf97b4",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "phases-challenge-stratygo-2.png",
+      "nom": "phases-challenge-stratygo-2",
+      "drapeau": "autre",
+      "largeur": 886,
+      "hauteur": 591,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 717039,
+      "transparence": true,
+      "sujet": {
+        "x": 16.9,
+        "y": 49.3,
+        "l": 67,
+        "h": 49.1,
+        "source": "visage"
+      },
+      "visages": 4,
+      "cadrage": [
+        50,
+        71
+      ],
+      "cadrage_css": "50% 71%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 57.5,
+        "bruit": 1.04,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "886 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "UN CHALLENGE DE STRATYGO · LES LOUPS · DE STRATYGO",
+        "blocs": 3,
+        "surface": 22.3,
+        "details": [
+          {
+            "texte": "UN CHALLENGE DE STRATYGO",
+            "niveau": "marque"
+          },
+          {
+            "texte": "LES LOUPS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DE STRATYGO",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "24e6b32ffa7230ca",
+      "drapeaux": [
+        "autre",
+        "4 visages",
+        "petite",
+        "filigrane ou marque"
+      ]
+    }
+  ]
+}

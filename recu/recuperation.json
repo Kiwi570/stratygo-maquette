@@ -1,0 +1,1224 @@
+{
+  "site": "https://www.stratygo.fr/",
+  "date": "2026-12-11T20:46:26.948Z",
+  "pages": [
+    "https://www.stratygo.fr/",
+    "https://www.stratygo.fr/challenge",
+    "https://www.stratygo.fr/recrutement",
+    "https://www.stratygo.fr/formation-2",
+    "https://www.stratygo.fr/mentions-l%C3%A9gales",
+    "https://www.stratygo.fr/online-store",
+    "https://www.stratygo.fr/accreditation",
+    "https://www.stratygo.fr/phases-challenge",
+    "https://www.stratygo.fr/",
+    "https://www.stratygo.fr/les-loups-de-stratygo",
+    "https://www.stratygo.fr/copie-de-les-loups-de-stratygo-p1"
+  ],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "origine": "https://static.wixstatic.com/media/464f7e_8390753d2bb745ab9ff7349290132c61~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 5,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 1200,
+      "hauteur": 339,
+      "poids": 25487,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "logo-clair.png",
+      "nom": "logo-clair",
+      "origine": "https://static.wixstatic.com/media/464f7e_f38a8597f1e34330a8a7f07ef0b5ef5b~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 5,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CHALLENGE TOP GUN",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1382,
+      "hauteur": 1482,
+      "poids": 45687,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "sous-marque"
+    },
+    {
+      "fichier": "logo-sombre-2.png",
+      "nom": "logo-sombre-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_cd19b6f67330477cbc7cae418f1e7fc4~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS CLIENTS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1956,
+      "largeur_origine": 2472,
+      "hauteur_origine": 2417,
+      "poids": 240869,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "logo-sombre-3.png",
+      "nom": "logo-sombre-3",
+      "origine": "https://static.wixstatic.com/media/464f7e_28a9ce2eceb64e73910256557659f9dc~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS MÉTIERS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 485,
+      "largeur_origine": 2341,
+      "hauteur_origine": 568,
+      "poids": 120150,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "logo-sombre-4.png",
+      "nom": "logo-sombre-4",
+      "origine": "https://static.wixstatic.com/media/464f7e_5f9d3df48cc345ef83c221664185f956~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS CLIENTS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 640,
+      "hauteur": 267,
+      "poids": 29759,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "logo-sombre-5.png",
+      "nom": "logo-sombre-5",
+      "origine": "https://static.wixstatic.com/media/464f7e_e5d22002406d46edb0f4a94669db65b0~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS CLIENTS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 251,
+      "poids": 22178,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "logo-sombre-6.png",
+      "nom": "logo-sombre-6",
+      "origine": "https://static.wixstatic.com/media/464f7e_7a09c4e05df940f49daefe9eefa4898c~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS CLIENTS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 320,
+      "hauteur": 201,
+      "poids": 42289,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "logo-clair-2.png",
+      "nom": "logo-clair-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_d4513c4bc872410aadcfcd0ddb8b5776~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Challenge STRATYGO MOBILE 2.0",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1609,
+      "hauteur": 524,
+      "poids": 29867,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "logo-clair-3.png",
+      "nom": "logo-clair-3",
+      "origine": "https://static.wixstatic.com/media/464f7e_730ab24eba894da4b62f06803b11542c~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "la casa de stratygo",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1081,
+      "hauteur": 333,
+      "poids": 33690,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "logo",
+      "marque": "partenaire"
+    },
+    {
+      "fichier": "contactez-nous.png",
+      "nom": "contactez-nous",
+      "origine": "https://static.wixstatic.com/media/464f7e_cf49864528a947078a510c43f7fd9cb6~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 5,
+      "emplacement": "img (pied)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CONTACTEZ NOUS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 2000,
+      "largeur_origine": 6250,
+      "hauteur_origine": 6250,
+      "poids": 1911395,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "equipe.jpg",
+      "nom": "equipe",
+      "origine": "https://static.wixstatic.com/media/464f7e_b0d8713ae0e244b68b8fe660c62aeef7~mv2.jpeg",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "DE L'ÉQUIPE",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1125,
+      "largeur_origine": 3840,
+      "hauteur_origine": 2160,
+      "poids": 335600,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo.jpg",
+      "nom": "force-vente-domicile-stratygo",
+      "origine": "https://static.wixstatic.com/media/464f7e_b1ebea4d184440418fe17787d92b92dbf000.jpg",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 1920,
+      "hauteur": 1080,
+      "poids": 264612,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "equipe-2.jpg",
+      "nom": "equipe-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_8299812582994d3aaac2071a2dc18a0e~mv2.jpeg",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "DE L'ÉQUIPE",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 1920,
+      "hauteur": 1080,
+      "poids": 436137,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "equipe-3.jpg",
+      "nom": "equipe-3",
+      "origine": "https://static.wixstatic.com/media/464f7e_98d9d4aa20d546218a502d89ad730a1f~mv2.jpeg",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "DE L'ÉQUIPE",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 1080,
+      "hauteur": 1440,
+      "poids": 246062,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "contactez-nous-2.png",
+      "nom": "contactez-nous-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_7bad40edb2fb4d0caa4d0c5e70a825ce~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 5,
+      "emplacement": "img (pied)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CONTACTEZ NOUS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 1080,
+      "hauteur": 1080,
+      "poids": 48975,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "cb-scout5-hdpi.png",
+      "nom": "cb-scout5-hdpi",
+      "origine": "https://maps.gstatic.com/mapfiles/api-3/images/cb_scout5_hdpi.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": "cb_scout5_hdpi"
+      },
+      "largeur": 430,
+      "hauteur": 1670,
+      "poids": 104139,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "equipe-4.png",
+      "nom": "equipe-4",
+      "origine": "https://static.wixstatic.com/media/464f7e_6f7a1cb46c7a43e3beac107dfb2a90c4~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "DE L'ÉQUIPE",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 16274,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "metiers.png",
+      "nom": "metiers",
+      "origine": "https://static.wixstatic.com/media/464f7e_55f4faf2e112449785bd8a12bc13822c~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS MÉTIERS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 20533,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "metiers-2.png",
+      "nom": "metiers-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_381ecd450b6344558e7608fe38210691~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS MÉTIERS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 12607,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "metiers-3.png",
+      "nom": "metiers-3",
+      "origine": "https://static.wixstatic.com/media/464f7e_36b55222473c4001810a39e460091b31~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "NOS MÉTIERS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 13220,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-2.webp",
+      "nom": "force-vente-domicile-stratygo-2",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8335!3i5511!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=47674",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 23188,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-3.webp",
+      "nom": "force-vente-domicile-stratygo-3",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8333!3i5511!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=71386",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 23880,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-4.webp",
+      "nom": "force-vente-domicile-stratygo-4",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8337!3i5511!4i256!2m3!1e0!2sm!3i806573614!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=17738",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 16230,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-5.webp",
+      "nom": "force-vente-domicile-stratygo-5",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8336!3i5510!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=128333",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 18816,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-6.webp",
+      "nom": "force-vente-domicile-stratygo-6",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8337!3i5510!4i256!2m3!1e0!2sm!3i806573614!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=110253",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 20576,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-7.webp",
+      "nom": "force-vente-domicile-stratygo-7",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8336!3i5511!4i256!2m3!1e0!2sm!3i806573614!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=29594",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 15128,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-8.webp",
+      "nom": "force-vente-domicile-stratygo-8",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8332!3i5511!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=83242",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 26294,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-9.webp",
+      "nom": "force-vente-domicile-stratygo-9",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8332!3i5510!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=44686",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 27024,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-10.webp",
+      "nom": "force-vente-domicile-stratygo-10",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8335!3i5510!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=9118",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 24894,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-11.webp",
+      "nom": "force-vente-domicile-stratygo-11",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8334!3i5511!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=59530",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 29164,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-12.webp",
+      "nom": "force-vente-domicile-stratygo-12",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8334!3i5510!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=20974",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 23914,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "force-vente-domicile-stratygo-13.webp",
+      "nom": "force-vente-domicile-stratygo-13",
+      "origine": "https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i14!2i8333!3i5510!4i256!2m3!1e0!2sm!3i806573650!3m18!2sfr!3sFR!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmwudC5mfHAuczozNnxwLmM6IzAwMDAwMHxwLmw6NDAscy5lOmwudC5zfHAudjpvbnxwLmM6IzAwMDAwMHxwLmw6MTYscy5lOmwuaXxwLnY6b2ZmLHMudDoxfHMuZTpnLmZ8cC5jOiMwMDAwMDB8cC5sOjIwLHMudDoxfHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjE3fHAudzoxLjIscy50OjV8cy5lOmd8cC5jOiMzMzMzMzN8cC5sOjIwfHAudjpvbixzLnQ6NXxzLmU6Zy5mfHAuZzowLjc1fHAudzowLjAxfHAudjpvbixzLnQ6ODF8cy5lOmcuZnxwLmM6IzQwNDA0MCxzLnQ6MnxzLmU6Z3xwLmM6IzAwMDAwMHxwLmw6MjEscy50OjN8cy5lOmwudHxwLnY6b24scy50OjN8cy5lOmwudC5mfHAudjpvbnxwLmM6I2ZmZmZmZixzLnQ6NDl8cy5lOmcuZnxwLmM6IzAwMDAwMHxwLmw6MTcscy50OjQ5fHMuZTpnLnN8cC5jOiMwMDAwMDB8cC5sOjI5fHAudzowLjIscy50OjUwfHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOCxzLnQ6NTF8cy5lOmd8cC5jOiMwMDAwMDB8cC5sOjE2LHMudDo0fHMuZTpnfHAuYzojMDAwMDAwfHAubDoxOSxzLnQ6NnxzLmU6Z3xwLmM6I2ZmZmZmZnxwLmw6MTc!4e0!5m2!1e3!5f2!23i46991212!23i47054750!23i47083502&key=AIzaSyCu6mU4lWgbxynxwy3yYJZcEZKO0QYnFu4&token=32830",
+      "page": "https://www.stratygo.fr/",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 512,
+      "hauteur": 512,
+      "poids": 20740,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "contactez-nous-3.png",
+      "nom": "contactez-nous-3",
+      "origine": "https://static.wixstatic.com/media/464f7e_5a282572cdc445b893ad56a7cb9214a5~mv2.png",
+      "page": "https://www.stratygo.fr/",
+      "pages": 5,
+      "emplacement": "img (pied)",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CONTACTEZ NOUS",
+        "page": "Force de vente à domicile | Stratygo France",
+        "fichier_origine": ""
+      },
+      "largeur": 400,
+      "hauteur": 300,
+      "poids": 13896,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2.png",
+      "nom": "challenge-stratygo-mobile-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_2ceef2c23b464d7fb9fb182628182cd2~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 2000,
+      "largeur_origine": 6250,
+      "hauteur_origine": 6250,
+      "poids": 89427,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "stratygo-game.png",
+      "nom": "stratygo-game",
+      "origine": "https://static.wixstatic.com/media/464f7e_be831493744b463f87d6320111f34c58~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "STRATYGO GAME",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 255,
+      "largeur_origine": 3543,
+      "hauteur_origine": 452,
+      "poids": 58252,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-2.jpg",
+      "nom": "challenge-stratygo-mobile-2-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_5e34245d90514ee08bcb31b410a11305f000.jpg",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1280,
+      "hauteur": 720,
+      "poids": 30415,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-3.jpg",
+      "nom": "challenge-stratygo-mobile-2-3",
+      "origine": "https://static.wixstatic.com/media/464f7e_ad49833f08e049ecb1c31726c4c89d33f000.jpg",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1280,
+      "hauteur": 720,
+      "poids": 72024,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-4.jpg",
+      "nom": "challenge-stratygo-mobile-2-4",
+      "origine": "https://static.wixstatic.com/media/464f7e_0ca38b3043a1493f9077ef34f3a9d18cf002.jpg",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1280,
+      "hauteur": 720,
+      "poids": 39754,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-top-gun.png",
+      "nom": "challenge-top-gun",
+      "origine": "https://static.wixstatic.com/media/464f7e_3df4d76d4f6248689fae97ac9678850b~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "CHALLENGE TOP GUN",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 733,
+      "hauteur": 804,
+      "poids": 664393,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "loups-stratygo.png",
+      "nom": "loups-stratygo",
+      "origine": "https://static.wixstatic.com/media/464f7e_f4384d4310f84b2b9c31b686054bc76c~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Les Loups de Stratygo",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1476,
+      "hauteur": 336,
+      "poids": 167224,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-noel.jpg",
+      "nom": "challenge-noel",
+      "origine": "https://static.wixstatic.com/media/464f7e_fe554e7451b64c219ef14b0a94ca61bd~mv2.jpg",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Challenge de Noel",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 799,
+      "hauteur": 534,
+      "poids": 53228,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-5.png",
+      "nom": "challenge-stratygo-mobile-2-5",
+      "origine": "https://static.wixstatic.com/media/464f7e_df84882596dc44e69ec920452c173c58~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1046,
+      "hauteur": 354,
+      "poids": 57753,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-6.png",
+      "nom": "challenge-stratygo-mobile-2-6",
+      "origine": "https://static.wixstatic.com/media/464f7e_608a8870afa346f5830f792765293b52~mv2.png",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 1081,
+      "hauteur": 333,
+      "poids": 33753,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "sddefault.jpg",
+      "nom": "sddefault",
+      "origine": "https://i.ytimg.com/vi/KlTO_fLtI2A/sddefault.jpg",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": "sddefault"
+      },
+      "largeur": 640,
+      "hauteur": 480,
+      "poids": 34285,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "sddefault-2.webp",
+      "nom": "sddefault-2",
+      "origine": "https://i.ytimg.com/vi_webp/KlTO_fLtI2A/sddefault.webp",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "reseau",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": "sddefault"
+      },
+      "largeur": 640,
+      "hauteur": 480,
+      "poids": 17548,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "challenge-stratygo-mobile-2-7.jpg",
+      "nom": "challenge-stratygo-mobile-2-7",
+      "origine": "https://static.wixstatic.com/media/464f7e_f0937f11c25c4f72a1bc38a1e9c8cf2af000.jpg",
+      "page": "https://www.stratygo.fr/challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Challenge STRATYGO MOBILE 2.0",
+        "page": "Challenge STRATYGO MOBILE 2.0",
+        "fichier_origine": ""
+      },
+      "largeur": 640,
+      "hauteur": 360,
+      "poids": 14239,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "recrutement.jpg",
+      "nom": "recrutement",
+      "origine": "https://static.wixstatic.com/media/464f7e_b3fd72a0171a477e8edf5d9f41a1e167f002.jpg",
+      "page": "https://www.stratygo.fr/recrutement",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Recrutement",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "RECRUTEMENT | Stratygo",
+        "fichier_origine": ""
+      },
+      "largeur": 1920,
+      "hauteur": 1080,
+      "poids": 176618,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "phases-challenge-stratygo.png",
+      "nom": "phases-challenge-stratygo",
+      "origine": "https://static.wixstatic.com/media/464f7e_f498971724fb4a8cbeed8fe877cdd568~mv2.png",
+      "page": "https://www.stratygo.fr/phases-challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Phases Challenge | Stratygo",
+        "fichier_origine": ""
+      },
+      "largeur": 886,
+      "hauteur": 1329,
+      "poids": 1983749,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    },
+    {
+      "fichier": "phases-challenge-stratygo-2.png",
+      "nom": "phases-challenge-stratygo-2",
+      "origine": "https://static.wixstatic.com/media/464f7e_483d90129fc945228f7cb862a7907df3~mv2.png",
+      "page": "https://www.stratygo.fr/phases-challenge",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Phases Challenge | Stratygo",
+        "fichier_origine": ""
+      },
+      "largeur": 886,
+      "hauteur": 591,
+      "poids": 717039,
+      "format": "png",
+      "transparence": true,
+      "drapeau": "autre"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://www.stratygo.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.stratygo.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.stratygo.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.stratygo.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.stratygo.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://www.stratygo.fr/undefined",
+      "raison": "pas une image"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/203dcdc2ac8b48de89313f90d2a4cda1.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7528824071724d12a3e6c31eee0b40d4.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_77dd02cc1e1c4bf288b637abe99b4eeb%7Emv2.jpg",
+      "raison": "repetee sur 10/11 pages"
+    },
+    {
+      "url": "https://static.parastorage.com/services/santa-resources/resources/editor/designPanel/panelTypes/default_pin_icon.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/transparent.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/generate_204?yq056A",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_881629d017614266bae8555aa1a6fa5e~mv2.png",
+      "raison": "523x79"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_6e9473dd50b349eb816d9b4373bbdcfc~mv2.png",
+      "raison": "405x103"
+    },
+    {
+      "url": "https://maps.gstatic.com/mapfiles/api-3/images/drag-cross_hdpi.png",
+      "raison": "26 px de large"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/tN8bsBl5wMI/hqdefault.jpg?sqp=-oaymwEbCKgBEF5IVfKriqkDDggBFQAAiEIYAXABwAEG&rs=AOn4CLA37SUHotWe56DnJuciBeDE38X6rg",
+      "raison": "168 px de large"
+    },
+    {
+      "url": "https://yt3.ggpht.com/ytc/AIdro_k5mWL3H5tSEsGyLqrkx4UckuXs4m7dB6bIj6UxRONMTj4=s88-c-k-c0x00ffffff-no-rj",
+      "raison": "88 px de large"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_1ae8b38983834ebe8d58590380b0d0b4~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_cf49864528a947078a510c43f7fd9cb6~mv2.png en 6250x6250"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_39057dd9ba6849f1a52ed47678e74093~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_cf49864528a947078a510c43f7fd9cb6~mv2.png en 6250x6250"
+    },
+    {
+      "url": "https://stratygo.nicoka.com/assets/img/global/img_6af6265e6534.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_8390753d2bb745ab9ff7349290132c61~mv2.png en 1200x339"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_2607a7f93dbd49f88875ead78b582636~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_608a8870afa346f5830f792765293b52~mv2.png en 1081x333"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_01a417e64e044165936a8db7f193abf4~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_6f7a1cb46c7a43e3beac107dfb2a90c4~mv2.png en 512x512"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_6a2834779eb148188e920a2de0f37382~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_6f7a1cb46c7a43e3beac107dfb2a90c4~mv2.png en 512x512"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_017824ab7a014b2995793ffb5b81f703~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_6f7a1cb46c7a43e3beac107dfb2a90c4~mv2.png en 512x512"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/464f7e_cdebe3ab20814d77a27208295bfdef9e~mv2.png",
+      "raison": "meme image que https://static.wixstatic.com/media/464f7e_f38a8597f1e34330a8a7f07ef0b5ef5b~mv2.png en 370x395"
+    }
+  ]
+}

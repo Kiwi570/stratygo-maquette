@@ -1,0 +1,18 @@
+{
+ "id": "20261214-154536-rapide-cible-partiel",
+ "date": "2026-12-14T14:47:53.029Z",
+ "date_locale": "2026-12-14T15:47:53+01:00",
+ "niveau": "rapide",
+ "pages": "/,/rejoindre,/metiers,/vie-chez-stratygo,/contact",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 7,
+ "aRegarder": 17,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

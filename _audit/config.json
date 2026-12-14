@@ -1,0 +1,43 @@
+{
+  "siteActuel": "www.stratygo.fr",
+  "pagesTypes": [
+    "/",
+    "/rejoindre",
+    "/metiers",
+    "/vie-chez-stratygo"
+  ],
+  "effets": [
+    "tournee",
+    "sans-plafond",
+    "podium",
+    "signature",
+    "escalier",
+    "cafe",
+    "badges",
+    "tampons",
+    "voiture",
+    "escalier-carriere",
+    "marche",
+    "chiffre-roule",
+    "methode",
+    "methode-pastille",
+    "frise",
+    "frise-point",
+    "billets",
+    "coeur",
+    "epingle",
+    "lumiere"
+  ],
+  "lieuxReels": [
+    "Villeneuve d'Ascq",
+    "Villeneuve-d'Ascq",
+    "Lille",
+    "Hellemmes",
+    "Mons-en-Barœul",
+    "Forest-sur-Marque",
+    "Roubaix",
+    "Berlin",
+    "Paris"
+  ],
+  "momentGestes": []
+}

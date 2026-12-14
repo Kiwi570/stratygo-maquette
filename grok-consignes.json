@@ -1,0 +1,210 @@
+{
+  "client": "Stratygo",
+  "activite": "services-b2b",
+  "direction": "A · La tournée",
+  "date": "2026-12-11T20:57:07.822Z",
+  "images": [
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · ouverture plein cadre, titre à gauche (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A door-to-door salesperson seen from behind and slightly to the side, wearing a plain brown polo shirt with no logo, a closed tablet tucked under one arm, standing on the doorstep of a red-brick terraced house and reaching towards the doorbell of a dark painted wooden front door, the right half of the frame; the left half is a calm stretch of soft-focus brick street and pale sky for a headline; low warm late-afternoon sun raking across the bricks, no face visible, no text, no house number. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil · ouverture plein cadre, titre à gauche (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A door-to-door salesperson seen from behind and slightly to the side, wearing a plain brown polo shirt with no logo, a closed tablet tucked under one arm, standing on the doorstep of a red-brick terraced house and reaching towards the doorbell of a dark painted wooden front door, the right half of the frame; the left half is a calm stretch of soft-focus brick street and pale sky for a headline; low warm late-afternoon sun raking across the bricks, no face visible, no text, no house number. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "rejoindre-ouverture",
+      "fichier": "rejoindre-ouverture.jpg",
+      "page": "rejoindre",
+      "emplacement": "Rejoindre l'équipe · ouverture scindée, photo à gauche (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop",
+        "visages",
+        "paysage qui dérive"
+      ],
+      "consigne": "Chest-level close-up of a person clipping a blank white name badge onto a plain brown cotton polo shirt, only the torso and one hand visible, no face, soft bright window daylight from the left, a pale sky-grey wall behind, shallow depth of field, the badge has absolutely no writing, generous calm space on the right. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, calm empty area in the right third of the frame for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. An ordinary residential street of red-brick terraced houses landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "rejoindre-ouverture",
+      "fichier": "rejoindre-ouverture-mobile.jpg",
+      "page": "rejoindre",
+      "emplacement": "Rejoindre l'équipe · ouverture scindée, photo à gauche (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop",
+        "visages",
+        "paysage qui dérive"
+      ],
+      "consigne": "Chest-level close-up of a person clipping a blank white name badge onto a plain brown cotton polo shirt, only the torso and one hand visible, no face, soft bright window daylight from the left, a pale sky-grey wall behind, shallow depth of field, the badge has absolutely no writing, generous calm space on the right. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. An ordinary residential street of red-brick terraced houses landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metiers-ouverture",
+      "fichier": "metiers-ouverture.jpg",
+      "page": "metiers",
+      "emplacement": "Nos métiers · bandeau sous le grand chiffre (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A quiet ordinary residential street of red-brick terraced houses at blue dusk, a long row of front doors, several windows glowing warm yellow, damp pavement softly reflecting the light, a calm pale-blue sky above, nobody, no cars, no readable signs or house numbers, wide and orderly composition, the lower third calm and dark for text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, the lower third stays dark and simple for text overlay. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metiers-ouverture",
+      "fichier": "metiers-ouverture-mobile.jpg",
+      "page": "metiers",
+      "emplacement": "Nos métiers · bandeau sous le grand chiffre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A quiet ordinary residential street of red-brick terraced houses at blue dusk, a long row of front doors, several windows glowing warm yellow, damp pavement softly reflecting the light, a calm pale-blue sky above, nobody, no cars, no readable signs or house numbers, wide and orderly composition, the lower third calm and dark for text. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "vie-ouverture",
+      "fichier": "vie-ouverture.jpg",
+      "page": "vie-chez-stratygo",
+      "emplacement": "La vie chez Stratygo · bandeau sous le grand titre (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans",
+        "texte parasite"
+      ],
+      "consigne": "Overhead view of a large pale wooden table during a morning team briefing: six paper coffee cups with steam, a few open notebooks with blank pages, two closed tablets, a few forearms in brown polo sleeves resting on the table at the edges of the frame, no faces, no writing, soft morning light from a window, warm and lively, the top third of the frame calm and uncluttered. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "vie-ouverture",
+      "fichier": "vie-ouverture-mobile.jpg",
+      "page": "vie-chez-stratygo",
+      "emplacement": "La vie chez Stratygo · bandeau sous le grand titre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans",
+        "texte parasite"
+      ],
+      "consigne": "Overhead view of a large pale wooden table during a morning team briefing: six paper coffee cups with steam, a few open notebooks with blank pages, two closed tablets, a few forearms in brown polo sleeves resting on the table at the edges of the frame, no faces, no writing, soft morning light from a window, warm and lively, the top third of the frame calm and uncluttered. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "vie-tournee",
+      "fichier": "vie-tournee.jpg",
+      "page": "vie-chez-stratygo",
+      "emplacement": "La vie chez Stratygo · la tournée avec le manager",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "Two salespeople seen from behind walking side by side along the pavement of a red-brick residential street, both in plain brown polo shirts with no logo, one carrying a closed tablet, the other gesturing ahead towards the next front door, relaxed and confident pace, low warm afternoon sun, long soft shadows, no faces, no readable signs. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metiers-telecoms",
+      "fichier": "metiers-telecoms.jpg",
+      "page": "metiers",
+      "emplacement": "Nos métiers · les télécoms",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Extreme close-up of a bundle of thin optical fibres glowing softly at their tips in warm white and a touch of red, strands entering from the left and converging, soft round bokeh in a dark anthracite background, no device, no logo, no text. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metiers-energie",
+      "fichier": "metiers-energie.jpg",
+      "page": "metiers",
+      "emplacement": "Nos métiers · l'énergie",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A single warm filament light bulb glowing above a plain wooden kitchen table at dusk, a window with soft blue evening light behind, calm domestic atmosphere, no person, no appliance brand, no text. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metiers-domotique",
+      "fichier": "metiers-domotique.jpg",
+      "page": "metiers",
+      "emplacement": "Nos métiers · la domotique",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A cosy living-room corner in the evening: a white radiator under a window, a wool throw on an armchair, a warm lamp, condensation lightly on the glass and cold blue dusk outside, nobody, no device on the wall, no text. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "metiers-caritatif",
+      "fichier": "metiers-caritatif.jpg",
+      "page": "metiers",
+      "emplacement": "Nos métiers · le caritatif (Care by Stratygo)",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A front door of a red-brick house standing half open at dusk, warm golden light spilling out onto the doorstep and a simple doormat, a porch lamp glowing, welcoming and generous mood, nobody, no text, no house number. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "Page 404 · image en tête",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A closed dark-green painted wooden front door of a red-brick house, seen straight on from the pavement, a plain doormat with a single dry autumn leaf on it, soft overcast daylight, nobody answering, a gentle touch of humour, no text, no house number, calm space on the left. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, energetic, warm and honest mood, palette of pale sky grey, red brick, anthracite and a touch of signal red, low late-afternoon sun, warm and clear, tactile red brick, painted wooden front doors, cotton polo shirts, damp pavement, set in an ordinary residential street of red-brick terraced houses on an early autumn afternoon, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

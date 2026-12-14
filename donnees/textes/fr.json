@@ -1,0 +1,248 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Postuler",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Stratygo",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : les formulaires sont simulés, rien n'est envoyé.",
+    "mentions": "Mentions légales · à compléter",
+    "confidentialite": "Politique de confidentialité · à compléter",
+    "suivre": "Nous suivre",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Accélérateur de ventes",
+    "accroche": "Force de vente en porte-à-porte : télécoms, énergie, domotique, caritatif."
+  },
+  "pages": {
+    "404": {
+      "titre": "Personne n'a ouvert · Stratygo",
+      "description": "Cette page n'existe pas. Retour à l'accueil de Stratygo.",
+      "nav": "Page introuvable",
+      "partageAlt": "Stratygo",
+      "accroche": "Personne n'a ouvert."
+    },
+    "accueil": {
+      "titre": "Stratygo · Force de vente en porte-à-porte, on recrute",
+      "description": "Stratygo recrute et forme des commerciaux de terrain pour la fibre, l'énergie, le thermostat connecté et la collecte de dons. 380 vendeurs, 13 agences, un CDI pour chacun.",
+      "nav": "Accueil",
+      "partageAlt": "Un commercial Stratygo sonne à une porte de briques",
+      "accroche": "Une porte, puis une autre. Puis une carrière."
+    },
+    "rejoindre": {
+      "titre": "Rejoindre l'équipe · Stratygo recrute",
+      "description": "Commercial, manager ou ADV : trois postes en CDI, commissions non plafonnées, challenges et plan de carrière. Postulez en trois étapes.",
+      "nav": "Rejoindre l'équipe",
+      "partageAlt": "Une main accroche un badge sur un polo marron",
+      "accroche": "Trois postes. Un CDI pour chacun."
+    },
+    "metiers": {
+      "titre": "Nos métiers · Stratygo, force de vente pour les marques",
+      "description": "Télécoms, énergie, domotique, caritatif : 83 000 ventes par an, 380 vendeurs, 13 agences. Confiez votre campagne en porte-à-porte à Stratygo.",
+      "nav": "Nos métiers",
+      "partageAlt": "Une rue de maisons de briques au crépuscule",
+      "accroche": "Une force de vente qui frappe à la bonne porte."
+    },
+    "vie-chez-stratygo": {
+      "titre": "La vie chez Stratygo · formation et challenges",
+      "description": "Un brief, un café, la tournée avec le manager, des challenges toute l'année et Care by Stratygo.",
+      "nav": "La vie chez Stratygo",
+      "partageAlt": "Le brief du matin autour d'une table",
+      "accroche": "Un brief, un café, puis la tournée."
+    },
+    "contact": {
+      "titre": "Contact · Stratygo",
+      "description": "Candidature, campagne à confier ou question : écrivez à Stratygo, 13 avenue de la Créativité, Villeneuve-d'Ascq.",
+      "nav": "Contact",
+      "partageAlt": "Stratygo, Villeneuve-d'Ascq",
+      "accroche": "Parlons-en."
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Force de vente en porte-à-porte",
+      "titre1": "Une porte, puis une autre.",
+      "titre2": "Puis une carrière.",
+      "texte": "Stratygo recrute et forme des commerciaux de terrain pour de grandes marques : la fibre, l'énergie, le thermostat connecté et la collecte de dons.",
+      "action": "Rejoindre l'équipe",
+      "action2": "Vous êtes une marque ?",
+      "info": "380 vendeurs · 13 agences · un CDI pour chacun"
+    },
+    "tournee": {
+      "titre": "La tournée",
+      "intro": "Quatre portes, quatre métiers, et derrière chacune une grande marque.",
+      "carnet": "Carnet de tournée",
+      "porte": "Porte",
+      "sur": "sur 4",
+      "depart": "Départ",
+      "fin": "Fin",
+      "retour": {
+        "surtitre": "Fin de tournée",
+        "titre": "Et chaque année, ça donne :"
+      },
+      "actionPoste": "Choisir mon poste",
+      "actionMarque": "Confier une campagne"
+    },
+    "pourquoi": {
+      "titre": "Pourquoi nous rejoindre",
+      "intro": "Ce que Stratygo promet à chaque vendeur, sans petites lignes.",
+      "plafond": "pas de plafond"
+    },
+    "journee": {
+      "surtitre": "La journée",
+      "titre": "Un brief, un café, puis la tournée.",
+      "texte": "Chaque journée commence à l'agence. Ensuite, l'équipe part avec son manager pour une balade enrichissante : on apprend sur le terrain, à plusieurs.",
+      "citation": "L'important ce ne sont pas vos qualités ou vos défauts, mais ce que vous en faites !",
+      "signature": "La devise de Stratygo",
+      "lien": "La vie chez Stratygo"
+    },
+    "postes": {
+      "titre": "Trois façons d'entrer",
+      "intro": "Trois postes, un CDI pour chacun.",
+      "lien": "Voir le poste"
+    },
+    "marques": {
+      "surtitre": "Pour les marques",
+      "titre": "Vous cherchez une force de vente ?",
+      "texte": "Nous recrutons, formons et encadrons les commerciaux qui frappent à la porte de vos futurs clients. Chaque vente passe ensuite par notre administration des ventes : contrôle qualité et suivi des dossiers.",
+      "clients": "Ils nous confient leur terrain",
+      "accreditations": "Accréditations Free et caritative",
+      "action": "Confier une campagne"
+    },
+    "appel": {
+      "titre": "Et si vous rejoigniez notre équipe ?",
+      "texte": "La question est écrite sur nos voitures. Pour y répondre, trois étapes : le poste, vos disponibilités, vos coordonnées.",
+      "action": "Postuler",
+      "action2": "Nous écrire",
+      "alt": "Véhicule Stratygo floqué « Et si vous rejoigniez notre équipe ? »"
+    }
+  },
+  "rejoindre": {
+    "surtitre": "Recrutement",
+    "titre1": "Trois postes.",
+    "titre2": "Un CDI pour chacun.",
+    "texte": "Commercial, manager ou ADV : choisissez votre porte d'entrée. Salaire attractif, commissions non plafonnées, challenges et bonus.",
+    "action": "Postuler",
+    "info": "CDI pour chaque vendeur",
+    "alt": "Deux commerciaux de dos marchent dans une rue de briques",
+    "postesTitre": "Les postes",
+    "missions": "Missions",
+    "postulerPoste": "Postuler à ce poste",
+    "attendTitre": "Ce qui vous attend",
+    "carriereTitre": "Un plan de carrière, marche après marche.",
+    "candidature": {
+      "titre": "Postuler en trois étapes",
+      "intro": "Deux minutes, et votre candidature part à l'équipe recrutement.",
+      "poste": "Le poste qui vous intéresse",
+      "ville": "Votre ville",
+      "dispo": "Disponible à partir du",
+      "permis": "Permis B",
+      "permisOui": "Oui",
+      "permisNon": "Non",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "message": "Un mot sur vous (facultatif)",
+      "suivant": "Continuer",
+      "precedent": "Retour",
+      "envoyer": "Envoyer ma candidature",
+      "recap": "Votre candidature",
+      "donnees": "Vos données servent uniquement à traiter votre candidature. <span class=\"a-completer\">Politique de confidentialité · à compléter</span>."
+    },
+    "faqTitre": "Vos questions",
+    "fin": "Une question avant de postuler ?",
+    "finLien": "Écrivez-nous"
+  },
+  "metiers": {
+    "surtitre": "Pour les marques",
+    "chiffre": "83 000",
+    "chiffreLibelle": "ventes par an",
+    "titre": "Une force de vente qui frappe à la bonne porte.",
+    "texte": "380 vendeurs, 13 agences, 76 arrondissements : Stratygo présente vos offres aux particuliers, en face à face.",
+    "action": "Confier une campagne",
+    "info": "380 vendeurs · 13 agences",
+    "alt": "Une rue de maisons de briques au crépuscule, fenêtres allumées",
+    "methodeTitre": "Comment nous travaillons",
+    "referencesTitre": "Ils nous confient leur terrain",
+    "membres": "Stratygo est membre",
+    "partenariat": {
+      "titre": "Confier une campagne",
+      "intro": "Votre secteur, votre besoin : nous revenons vers vous pour en parler.",
+      "entreprise": "Entreprise ou association",
+      "secteur": "Secteur",
+      "secteurs": {
+        "telecoms": "Télécoms",
+        "energie": "Énergie",
+        "domotique": "Domotique",
+        "caritatif": "Association, collecte de dons",
+        "autre": "Autre"
+      },
+      "nom": "Votre nom",
+      "email": "E-mail professionnel",
+      "tel": "Téléphone",
+      "message": "Votre projet",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos données servent uniquement à répondre à votre demande. <span class=\"a-completer\">Politique de confidentialité · à compléter</span>."
+    },
+    "fin": "Vous préférez en parler de vive voix ?",
+    "finTexte": "Appelez-nous, ou écrivez à contact@stratygo.fr."
+  },
+  "vie": {
+    "titre": "La vie chez Stratygo",
+    "texte": "Une équipe, un manager, une tournée. Et des challenges toute l'année.",
+    "action": "Rejoindre l'équipe",
+    "info": "Challenges et bonus toute l'année",
+    "alt": "Le brief du matin : gobelets de café et carnets sur une grande table",
+    "journeeTitre": "Une journée, en quatre temps",
+    "formationTitre": "La formation se fait sur le terrain.",
+    "formationTexte": "Le manager recrute, forme et anime son équipe de 4 à 8 commerciaux. Les plus anciens aident les nouveaux à s'intégrer. Et pour qui veut aller plus loin, le plan de carrière mène à manager, puis à directeur d'agence.",
+    "formationAlt": "Deux commerciaux de dos marchent dans une rue de briques",
+    "challengesTitre": "Les challenges",
+    "challengesTexte": "Toute l'année, des challenges et des bonus pour les équipes. Quelques-uns des derniers :",
+    "billet": "Challenge",
+    "equipeTitre": "L'équipe",
+    "equipeTexte": "En polo, devant le fond de la marque : une partie de l'équipe Stratygo.",
+    "equipeAlt": "Six membres de l'équipe Stratygo en polo, devant le fond étoilé de la marque",
+    "careTitre": "Care by Stratygo",
+    "careTexte": "Le même savoir-faire, au service d'associations à but non lucratif : nos équipes collectent des dons, porte après porte.",
+    "careAlt": "Une porte entrouverte d'où sort une lumière chaude",
+    "finTitre": "Prochaine étape : postuler.",
+    "finLien": "Voir les postes"
+  },
+  "contact": {
+    "titre": "Parlons-en.",
+    "texte": "Une candidature, une campagne à confier ou une question : écrivez-nous, ou appelez.",
+    "action": "Écrire un message",
+    "adresseTitre": "Adresse",
+    "telTitre": "Téléphone",
+    "emailTitre": "E-mail",
+    "plan": "Plan schématique, non à l'échelle",
+    "formTitre": "Votre message",
+    "objet": "Objet",
+    "objets": {
+      "candidature": "Une candidature",
+      "partenariat": "Une campagne à confier",
+      "autre": "Une autre question"
+    },
+    "nom": "Nom",
+    "email": "E-mail",
+    "tel": "Téléphone",
+    "message": "Message",
+    "envoyer": "Envoyer",
+    "donnees": "Vos données servent uniquement à vous répondre. <span class=\"a-completer\">Politique de confidentialité · à compléter</span>.",
+    "reseaux": "Stratygo sur les réseaux"
+  },
+  "introuvable": {
+    "titre": "Personne n'a ouvert.",
+    "texte": "Cette porte ne mène nulle part. La tournée continue sur l'accueil.",
+    "retour": "Retour à l'accueil",
+    "alt": "Une porte close, un paillasson et une feuille morte"
+  }
+}
