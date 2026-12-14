@@ -30,48 +30,6 @@
       "lieux": [
         ""
       ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/metiers",
-      "taille": "768×1024",
-      "mode": "normal",
-      "selecteur": "section#references « Ils nous confient leur terrain Accréditation Free  »",
-      "lieux": [
-        "768×1024 normal",
-        "390×844 normal",
-        "320×568 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "390×844 sansWebgl",
-        "320×568 sansJs"
-      ]
-    },
-    {
-      "niveau": "regarder",
-      "controle": "section sans visuel",
-      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
-      "etape": "mesures",
-      "page": "/metiers",
-      "taille": "768×1024",
-      "mode": "normal",
-      "selecteur": "section#partenariat « Confier une campagne Votre secteur, votre besoin : »",
-      "lieux": [
-        "768×1024 normal",
-        "390×844 normal",
-        "320×568 normal",
-        "844×390 normal",
-        "390×844 sansJs",
-        "1920×1080 normal",
-        "1366×768 normal",
-        "390×844 sansWebgl",
-        "1366×768 sansJs",
-        "320×568 sansJs",
-        "1366×768 sansWebgl"
-      ]
     }
   ],
   "nonLances": [],
@@ -81,15 +39,15 @@
     "robots.txt": 1,
     "numéro de version": 1,
     "langues": 1,
-    "mesures": 11,
-    "balayage": 1
+    "bords de l’écran": 6
   },
   "infos": [
     "Numéro de version des fichiers : ?v=1",
-    "Journal v1 : 10 étape(s) notée(s), 4184 min de travail pour 55 min de budget, 4101 min d’attente de l’utilisateur.",
+    "Journal v1 : 12 étape(s) notée(s), 4186 min de travail pour 100 min de budget, 4101 min d’attente de l’utilisateur.",
     "Journal : « aperçu de l'accueil en films (attente de la réponse notée à part) » 3913 min pour 5 prévues.",
-    "Audit standard : étapes lourdes sur /metiers.",
-    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés."
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "bords de l’écran / 1920×1080 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 359 images d’intro, 13 de voile et 131 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px."
   ],
   "grille": []
 }

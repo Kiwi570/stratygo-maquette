@@ -116,6 +116,20 @@
           "debut": "2026-12-14T19:22:55+01:00",
           "fin": "2026-12-14T19:29:21+01:00",
           "horloge": true
+        },
+        {
+          "etape": "audit complet (validation)",
+          "budget": 0,
+          "debut": "2026-12-14T19:32:58+01:00",
+          "fin": "2026-12-14T19:53:33+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "analyse, bibliothèque et questions (suite)",
+          "budget": 0,
+          "debut": "2026-12-14T19:53:33+01:00",
+          "fin": "",
+          "horloge": true
         }
       ],
       "attentes": [
@@ -151,8 +165,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 4,
-        "passes": 8,
-        "minutesDePasses": 42,
+        "passes": 10,
+        "minutesDePasses": 62,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -277,6 +291,32 @@
             "minutes": 0.4,
             "echecs": 0,
             "aRegarder": 5,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261214-193258-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T19:32:58+01:00",
+            "fin": "2026-12-14T19:52:06+01:00",
+            "minutes": 19.1,
+            "echecs": 0,
+            "aRegarder": 15,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261214-195219-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "fichiers,bords",
+            "debut": "2026-12-14T19:52:19+01:00",
+            "fin": "2026-12-14T19:53:23+01:00",
+            "minutes": 1.1,
+            "echecs": 0,
+            "aRegarder": 3,
             "statut": "complet",
             "parControle": {}
           }

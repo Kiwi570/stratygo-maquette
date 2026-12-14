@@ -1,15 +1,15 @@
 # Rapport d’audit
 
-Projet : `stratygo-maquette` · 14/12/2026 19:30:56 · 0 min · 1 page(s) · audit standard ciblé sur /metiers (étapes : fichiers, mesures)
+Projet : `stratygo-maquette` · 14/12/2026 19:53:23 · 1 min · 6 page(s) · audit complet (étapes : fichiers, bords)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261214-193033-standard-cible-partiel` · version ?v=1
+- Passe : `20261214-195219-complet-partiel` · version ?v=1
 - Échecs : **0**
-- À regarder : **5**
+- À regarder : **3**
 - Non lancé : **0**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (11), balayage (1)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), bords de l’écran (6)
 
 ## Passes de cette version (?v=1)
 
@@ -24,7 +24,9 @@ Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fa
 | 20261214-191537-standard-partiel | standard | toutes | fichiers, mesures, parcours | 1 | 15 | 0 | échecs |
 | 20261214-192255-standard-cible-partiel | standard | /,/contact | fichiers, mesures | 0 | 7 | 0 | complet |
 | 20261214-192339-complet-partiel | complet | toutes | mesures, ecran | 0 | 11 | 0 | complet |
-| **20261214-193033-standard-cible-partiel** (celle-ci) | standard | /metiers | fichiers, mesures | 0 | 5 | 0 | complet |
+| 20261214-193033-standard-cible-partiel | standard | /metiers | fichiers, mesures | 0 | 5 | 0 | complet |
+| 20261214-193258-complet | complet | toutes | toutes | 0 | 15 | 2 | INCOMPLET |
+| **20261214-195219-complet-partiel** (celle-ci) | complet | toutes | fichiers, bords | 0 | 3 | 0 | complet |
 
 ## Échecs
 
@@ -38,11 +40,6 @@ Aucun.
 - **« à compléter » visible** — `metiers.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 - **« à compléter » visible** — `rejoindre.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 
-### section sans visuel (2)
-
-- **section sans visuel** — `/metiers` — section#references « Ils nous confient leur terrain Accréditation Free  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 390×844 sansWebgl, +1)_
-- **section sans visuel** — `/metiers` — section#partenariat « Confier une campagne Votre secteur, votre besoin : » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 1920×1080 normal, +5)_
-
 ## Non lancé
 
 Tout a été lancé.
@@ -51,10 +48,11 @@ Tout a été lancé.
 ## Repères
 
 - Numéro de version des fichiers : ?v=1
-- Journal v1 : 10 étape(s) notée(s), 4184 min de travail pour 55 min de budget, 4101 min d’attente de l’utilisateur.
+- Journal v1 : 12 étape(s) notée(s), 4186 min de travail pour 100 min de budget, 4101 min d’attente de l’utilisateur.
 - Journal : « aperçu de l'accueil en films (attente de la réponse notée à part) » 3913 min pour 5 prévues.
-- Audit standard : étapes lourdes sur /metiers.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
+- bords de l’écran / 1920×1080 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
+- Bords de l’écran : 359 images d’intro, 13 de voile et 131 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
 
 ## Fichiers
 
